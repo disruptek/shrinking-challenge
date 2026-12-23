@@ -35,8 +35,8 @@ The tests here use it to show that each generator makes the smallest known count
 | [reverse](/challenges/reverse.md) | [reverse.lisp](/pbt-libraries/elle/challenges/reverse.lisp) | [reverse.md](/pbt-libraries/elle/reports/reverse.md) |
 
 The [summary](/pbt-libraries/elle/reports/summary.md) holds one row for each report.
-Ten of the thirteen properties shrink to the smallest counterexample in every run.
-`bound5` does in 91% of the runs, `binheap` in 61% and `lengthlist` in 19%.
+Eleven of the thirteen properties shrink to the smallest counterexample in every run.
+`bound5` does in 99% of the runs, and `binheap` in 96%.
 
 ## How a Run Is Measured
 
@@ -71,11 +71,10 @@ running at once. They include the JIT's warm-up. Everything else in a record rep
   So `difference` draws a magnitude `w` from 0 to 30 first, then an integer from 1 to 2^(w+1) less one.
   Ranges that do not overlap, from 2^w up, shrink worse: many runs then end on pairs such as `[16 17]`.
 - `lengthlist` draws the length and binds the array to it, as the challenge asks.
-  `check:array-of` with a range of lengths tells the shrinker which choices make each element. This form does not,
-  so the shrinker often cannot delete the zeros before the 900. Given `(check:array-of (check:int 0 1000) 100 :min 1)`
-  instead, all of 200 seeds shrank to `[900]`.
-- The test suite of `std/check` holds versions of nine of these challenges, with smaller ranges.
-  Its shrinker was therefore written with them in view. It holds no version of `binheap` or `lengthlist`.
+  Deleting an element alone then leaves the length too high, and lowering the length alone drops the last element.
+  One step of the shrinker does both: it lowers a choice by `k` and deletes `k` later choices.
+- The test suite of `std/check` holds a version of each of these challenges, some with smaller ranges.
+  Its shrinker was therefore written with them in view.
 
 ## Running the Challenges
 

@@ -18,8 +18,8 @@ See [every run](/pbt-libraries/elle/reports/coupling.json), with its first faili
 
 | Metric | Min | Max | Median | Mean | 95% CI |
 |---|---|---|---|---|---|
-| Evaluations | 29 | 389 | 194.0 | 193.9 | 173.3–214.4 |
-| Shrinking time (ms) | 2.56 | 101.90 | 20.07 | 21.65 | 18.61–24.69 |
+| Evaluations | 35 | 395 | 200.0 | 199.9 | 179.3–220.4 |
+| Shrinking time (ms) | 2.88 | 76.68 | 16.94 | 17.79 | 15.55–20.03 |
 | Cases to failure | 2 | 32 | 12.0 | 12.9 | 11.6–14.2 |
 
 [How a run is measured](/pbt-libraries/elle/README.md) says what each metric counts.

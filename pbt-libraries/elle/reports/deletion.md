@@ -18,8 +18,8 @@ See [every run](/pbt-libraries/elle/reports/deletion.json), with its first faili
 
 | Metric | Min | Max | Median | Mean | 95% CI |
 |---|---|---|---|---|---|
-| Evaluations | 22 | 807 | 60.0 | 126.5 | 94.5–158.5 |
-| Shrinking time (ms) | 2.97 | 168.32 | 8.22 | 22.18 | 15.39–28.97 |
+| Evaluations | 27 | 812 | 65.0 | 131.5 | 99.5–163.5 |
+| Shrinking time (ms) | 3.42 | 163.83 | 9.03 | 21.69 | 15.20–28.19 |
 | Cases to failure | 3 | 229 | 33.0 | 40.0 | 33.5–46.4 |
 
 [How a run is measured](/pbt-libraries/elle/README.md) says what each metric counts.

@@ -4,24 +4,13 @@ This report was generated with Elle 2.0.0. It covers [this challenge](/challenge
 
 ## Normalization
 
-std/check produced 59 distinct counterexamples across 100 failing runs:
+std/check produced 1 distinct counterexample across 100 failing runs:
 
 | Prevalence | Counterexample |
 |---|---|
-| 19% | `[900]` |
-| 4% | `[0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 … 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 900]` |
-| 3% | `[0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 … 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 900]` |
-| 3% | `[0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 … 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 900]` |
-| 3% | `[0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 … 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 900]` |
-| 3% | `[0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 900]` |
-| 2% | `[0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 … 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 900]` |
-| 2% | `[0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 … 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 900]` |
-| 2% | `[0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 … 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 900]` |
-| 2% | `[0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 … 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 900]` |
+| 100% | `[900]` |
 
-And 49 more.
-
-19% of the runs reached the smallest counterexample, `[900]`.
+100% of the runs reached the smallest counterexample, `[900]`.
 
 See [every run](/pbt-libraries/elle/reports/lengthlist.json), with its first failing value.
 
@@ -29,8 +18,8 @@ See [every run](/pbt-libraries/elle/reports/lengthlist.json), with its first fai
 
 | Metric | Min | Max | Median | Mean | 95% CI |
 |---|---|---|---|---|---|
-| Evaluations | 29 | 371 | 193.0 | 190.4 | 169.5–211.3 |
-| Shrinking time (ms) | 2.68 | 339.56 | 58.67 | 80.88 | 65.84–95.92 |
+| Evaluations | 29 | 387 | 209.0 | 203.3 | 181.5–225.1 |
+| Shrinking time (ms) | 2.65 | 388.73 | 58.33 | 80.21 | 65.13–95.29 |
 | Cases to failure | 2 | 5 | 2.0 | 2.1 | 2.0–2.2 |
 
 [How a run is measured](/pbt-libraries/elle/README.md) says what each metric counts.

@@ -1,8 +1,8 @@
 [
   {
     "cases": 356,
-    "evaluations": 144,
-    "milliseconds": 37.65494399999999,
+    "evaluations": 156,
+    "milliseconds": 28.84379000000001,
     "minimal": true,
     "original": {
       "p": "[14 11]"
@@ -14,8 +14,8 @@
   },
   {
     "cases": 141,
-    "evaluations": 135,
-    "milliseconds": 28.924882000000014,
+    "evaluations": 147,
+    "milliseconds": 20.750230999999992,
     "minimal": true,
     "original": {
       "p": "[16 13]"
@@ -27,8 +27,8 @@
   },
   {
     "cases": 154,
-    "evaluations": 156,
-    "milliseconds": 26.980327,
+    "evaluations": 168,
+    "milliseconds": 19.28465400000001,
     "minimal": true,
     "original": {
       "p": "[26 30]"
@@ -40,8 +40,8 @@
   },
   {
     "cases": 1116,
-    "evaluations": 87,
-    "milliseconds": 13.325255000000036,
+    "evaluations": 99,
+    "milliseconds": 9.648903999999959,
     "minimal": true,
     "original": {
       "p": "[12 8]"
@@ -53,8 +53,8 @@
   },
   {
     "cases": 22,
-    "evaluations": 100,
-    "milliseconds": 13.971475999999983,
+    "evaluations": 112,
+    "milliseconds": 12.276108000000008,
     "minimal": true,
     "original": {
       "p": "[24 20]"
@@ -66,8 +66,8 @@
   },
   {
     "cases": 581,
-    "evaluations": 144,
-    "milliseconds": 19.509103999999944,
+    "evaluations": 156,
+    "milliseconds": 13.50431099999999,
     "minimal": true,
     "original": {
       "p": "[15 11]"
@@ -79,8 +79,8 @@
   },
   {
     "cases": 493,
-    "evaluations": 150,
-    "milliseconds": 18.574564000000017,
+    "evaluations": 162,
+    "milliseconds": 20.823537999999974,
     "minimal": true,
     "original": {
       "p": "[12 11]"
@@ -92,8 +92,8 @@
   },
   {
     "cases": 209,
-    "evaluations": 97,
-    "milliseconds": 11.76534100000004,
+    "evaluations": 109,
+    "milliseconds": 14.367689000000016,
     "minimal": true,
     "original": {
       "p": "[546 542]"
@@ -105,8 +105,8 @@
   },
   {
     "cases": 132,
-    "evaluations": 208,
-    "milliseconds": 26.551011999999986,
+    "evaluations": 220,
+    "milliseconds": 26.263864000000027,
     "minimal": true,
     "original": {
       "p": "[27 28]"
@@ -118,8 +118,8 @@
   },
   {
     "cases": 306,
-    "evaluations": 137,
-    "milliseconds": 17.218622000000018,
+    "evaluations": 149,
+    "milliseconds": 19.20358199999994,
     "minimal": true,
     "original": {
       "p": "[16 13]"
@@ -131,8 +131,8 @@
   },
   {
     "cases": 161,
-    "evaluations": 144,
-    "milliseconds": 17.594426000000052,
+    "evaluations": 156,
+    "milliseconds": 21.183131999999993,
     "minimal": true,
     "original": {
       "p": "[62 59]"
@@ -144,8 +144,8 @@
   },
   {
     "cases": 13,
-    "evaluations": 98,
-    "milliseconds": 12.174968999999924,
+    "evaluations": 110,
+    "milliseconds": 14.716402000000016,
     "minimal": true,
     "original": {
       "p": "[10 6]"
@@ -157,8 +157,8 @@
   },
   {
     "cases": 348,
-    "evaluations": 146,
-    "milliseconds": 18.407760999999965,
+    "evaluations": 158,
+    "milliseconds": 19.822832000000012,
     "minimal": true,
     "original": {
       "p": "[14 16]"
@@ -170,8 +170,8 @@
   },
   {
     "cases": 5262,
-    "evaluations": 95,
-    "milliseconds": 7.839864000000141,
+    "evaluations": 107,
+    "milliseconds": 8.566085000000001,
     "minimal": true,
     "original": {
       "p": "[11 10]"
@@ -183,8 +183,8 @@
   },
   {
     "cases": 1361,
-    "evaluations": 149,
-    "milliseconds": 12.081042000000153,
+    "evaluations": 161,
+    "milliseconds": 12.800581000000033,
     "minimal": true,
     "original": {
       "p": "[15 12]"
@@ -196,8 +196,8 @@
   },
   {
     "cases": 1273,
-    "evaluations": 90,
-    "milliseconds": 7.4465870000000045,
+    "evaluations": 102,
+    "milliseconds": 8.35663199999992,
     "minimal": true,
     "original": {
       "p": "[11 7]"
@@ -209,8 +209,8 @@
   },
   {
     "cases": 324,
-    "evaluations": 218,
-    "milliseconds": 17.05625700000013,
+    "evaluations": 230,
+    "milliseconds": 17.83932499999996,
     "minimal": true,
     "original": {
       "p": "[115 118]"
@@ -222,8 +222,8 @@
   },
   {
     "cases": 673,
-    "evaluations": 158,
-    "milliseconds": 16.398795000000188,
+    "evaluations": 170,
+    "milliseconds": 13.418669999999855,
     "minimal": true,
     "original": {
       "p": "[30 29]"
@@ -235,8 +235,8 @@
   },
   {
     "cases": 30,
-    "evaluations": 93,
-    "milliseconds": 7.654666000000088,
+    "evaluations": 105,
+    "milliseconds": 8.590410000000048,
     "minimal": true,
     "original": {
       "p": "[44 43]"
@@ -248,8 +248,8 @@
   },
   {
     "cases": 18,
-    "evaluations": 143,
-    "milliseconds": 11.465899999999918,
+    "evaluations": 155,
+    "milliseconds": 17.460806000000105,
     "minimal": true,
     "original": {
       "p": "[33 30]"
@@ -261,8 +261,8 @@
   },
   {
     "cases": 115,
-    "evaluations": 136,
-    "milliseconds": 11.183630999999972,
+    "evaluations": 148,
+    "milliseconds": 16.703155999999943,
     "minimal": true,
     "original": {
       "p": "[10 14]"
@@ -274,8 +274,8 @@
   },
   {
     "cases": 315,
-    "evaluations": 157,
-    "milliseconds": 12.445907000000034,
+    "evaluations": 169,
+    "milliseconds": 18.415955999999902,
     "minimal": true,
     "original": {
       "p": "[52 54]"
@@ -287,8 +287,8 @@
   },
   {
     "cases": 3290,
-    "evaluations": 145,
-    "milliseconds": 11.730686000000379,
+    "evaluations": 157,
+    "milliseconds": 14.336990999999966,
     "minimal": true,
     "original": {
       "p": "[15 19]"
@@ -300,8 +300,8 @@
   },
   {
     "cases": 715,
-    "evaluations": 114,
-    "milliseconds": 8.948059999999813,
+    "evaluations": 126,
+    "milliseconds": 10.018255999999948,
     "minimal": true,
     "original": {
       "p": "[850 851]"
@@ -313,8 +313,8 @@
   },
   {
     "cases": 605,
-    "evaluations": 143,
-    "milliseconds": 11.46895499999978,
+    "evaluations": 155,
+    "milliseconds": 12.189055000000337,
     "minimal": true,
     "original": {
       "p": "[16 13]"
@@ -326,8 +326,8 @@
   },
   {
     "cases": 353,
-    "evaluations": 128,
-    "milliseconds": 10.643598000000143,
+    "evaluations": 140,
+    "milliseconds": 11.41007500000013,
     "minimal": true,
     "original": {
       "p": "[16 20]"
@@ -339,8 +339,8 @@
   },
   {
     "cases": 220,
-    "evaluations": 89,
-    "milliseconds": 7.346850000000238,
+    "evaluations": 101,
+    "milliseconds": 8.077949999999667,
     "minimal": true,
     "original": {
       "p": "[11 7]"
@@ -352,8 +352,8 @@
   },
   {
     "cases": 1440,
-    "evaluations": 148,
-    "milliseconds": 11.472312000000429,
+    "evaluations": 160,
+    "milliseconds": 12.543870000000013,
     "minimal": true,
     "original": {
       "p": "[42 46]"
@@ -365,8 +365,8 @@
   },
   {
     "cases": 984,
-    "evaluations": 149,
-    "milliseconds": 11.729994999999604,
+    "evaluations": 161,
+    "milliseconds": 12.54078500000011,
     "minimal": true,
     "original": {
       "p": "[14 15]"
@@ -378,8 +378,8 @@
   },
   {
     "cases": 1077,
-    "evaluations": 142,
-    "milliseconds": 11.453966999999565,
+    "evaluations": 154,
+    "milliseconds": 12.12913300000018,
     "minimal": true,
     "original": {
       "p": "[15 12]"
@@ -391,8 +391,8 @@
   },
   {
     "cases": 283,
-    "evaluations": 143,
-    "milliseconds": 11.572238999999929,
+    "evaluations": 155,
+    "milliseconds": 12.193423000000259,
     "minimal": true,
     "original": {
       "p": "[13 15]"
@@ -404,8 +404,8 @@
   },
   {
     "cases": 377,
-    "evaluations": 142,
-    "milliseconds": 11.603447999999794,
+    "evaluations": 154,
+    "milliseconds": 12.435266000000222,
     "minimal": true,
     "original": {
       "p": "[14 15]"
@@ -417,8 +417,8 @@
   },
   {
     "cases": 1306,
-    "evaluations": 142,
-    "milliseconds": 11.396169999999817,
+    "evaluations": 154,
+    "milliseconds": 12.120197000000221,
     "minimal": true,
     "original": {
       "p": "[14 13]"
@@ -430,8 +430,8 @@
   },
   {
     "cases": 29,
-    "evaluations": 139,
-    "milliseconds": 11.192407000000237,
+    "evaluations": 151,
+    "milliseconds": 11.858896000000119,
     "minimal": true,
     "original": {
       "p": "[17 19]"
@@ -443,8 +443,8 @@
   },
   {
     "cases": 836,
-    "evaluations": 149,
-    "milliseconds": 12.093486000000375,
+    "evaluations": 161,
+    "milliseconds": 20.427466000000116,
     "minimal": true,
     "original": {
       "p": "[11 13]"
@@ -456,8 +456,8 @@
   },
   {
     "cases": 478,
-    "evaluations": 157,
-    "milliseconds": 12.311705000000117,
+    "evaluations": 169,
+    "milliseconds": 13.031424000000236,
     "minimal": true,
     "original": {
       "p": "[31 29]"
@@ -469,8 +469,8 @@
   },
   {
     "cases": 455,
-    "evaluations": 149,
-    "milliseconds": 12.07331800000011,
+    "evaluations": 161,
+    "milliseconds": 12.399959999999766,
     "minimal": true,
     "original": {
       "p": "[13 15]"
@@ -482,8 +482,8 @@
   },
   {
     "cases": 1647,
-    "evaluations": 136,
-    "milliseconds": 11.167250000000184,
+    "evaluations": 148,
+    "milliseconds": 11.693106000000064,
     "minimal": true,
     "original": {
       "p": "[15 18]"
@@ -495,8 +495,8 @@
   },
   {
     "cases": 608,
-    "evaluations": 138,
-    "milliseconds": 10.963027000000292,
+    "evaluations": 150,
+    "milliseconds": 11.716750000000165,
     "minimal": true,
     "original": {
       "p": "[12 15]"
@@ -508,8 +508,8 @@
   },
   {
     "cases": 404,
-    "evaluations": 144,
-    "milliseconds": 11.643122000000172,
+    "evaluations": 156,
+    "milliseconds": 12.133229999999884,
     "minimal": true,
     "original": {
       "p": "[15 13]"
@@ -521,8 +521,8 @@
   },
   {
     "cases": 2357,
-    "evaluations": 196,
-    "milliseconds": 15.320083999999845,
+    "evaluations": 208,
+    "milliseconds": 16.453057000000104,
     "minimal": true,
     "original": {
       "p": "[19 22]"
@@ -534,8 +534,8 @@
   },
   {
     "cases": 1044,
-    "evaluations": 210,
-    "milliseconds": 16.326971000000245,
+    "evaluations": 222,
+    "milliseconds": 17.00459100000007,
     "minimal": true,
     "original": {
       "p": "[181 182]"
@@ -547,8 +547,8 @@
   },
   {
     "cases": 585,
-    "evaluations": 184,
-    "milliseconds": 14.844972999999761,
+    "evaluations": 196,
+    "milliseconds": 15.664628999999763,
     "minimal": true,
     "original": {
       "p": "[18 17]"
@@ -560,8 +560,8 @@
   },
   {
     "cases": 495,
-    "evaluations": 150,
-    "milliseconds": 12.011773000000225,
+    "evaluations": 162,
+    "milliseconds": 13.043075000000126,
     "minimal": true,
     "original": {
       "p": "[17 14]"
@@ -573,8 +573,8 @@
   },
   {
     "cases": 218,
-    "evaluations": 93,
-    "milliseconds": 7.531455000000076,
+    "evaluations": 105,
+    "milliseconds": 8.216819999999903,
     "minimal": true,
     "original": {
       "p": "[10 8]"
@@ -586,8 +586,8 @@
   },
   {
     "cases": 92,
-    "evaluations": 207,
-    "milliseconds": 16.107258999999985,
+    "evaluations": 219,
+    "milliseconds": 16.73778999999964,
     "minimal": true,
     "original": {
       "p": "[29 31]"
@@ -599,8 +599,8 @@
   },
   {
     "cases": 2482,
-    "evaluations": 144,
-    "milliseconds": 11.383726000000038,
+    "evaluations": 156,
+    "milliseconds": 12.124254000000612,
     "minimal": true,
     "original": {
       "p": "[14 18]"
@@ -612,8 +612,8 @@
   },
   {
     "cases": 316,
-    "evaluations": 150,
-    "milliseconds": 11.622463000000138,
+    "evaluations": 162,
+    "milliseconds": 12.591078999999894,
     "minimal": true,
     "original": {
       "p": "[17 15]"
@@ -625,8 +625,8 @@
   },
   {
     "cases": 684,
-    "evaluations": 156,
-    "milliseconds": 12.15236600000047,
+    "evaluations": 168,
+    "milliseconds": 12.91609799999982,
     "minimal": true,
     "original": {
       "p": "[57 61]"
@@ -638,8 +638,8 @@
   },
   {
     "cases": 701,
-    "evaluations": 156,
-    "milliseconds": 12.170961999999896,
+    "evaluations": 168,
+    "milliseconds": 12.808545999999588,
     "minimal": true,
     "original": {
       "p": "[43 47]"
@@ -651,8 +651,8 @@
   },
   {
     "cases": 315,
-    "evaluations": 84,
-    "milliseconds": 6.952389999999475,
+    "evaluations": 96,
+    "milliseconds": 7.714078000000235,
     "minimal": true,
     "original": {
       "p": "[11 7]"
@@ -664,8 +664,8 @@
   },
   {
     "cases": 553,
-    "evaluations": 96,
-    "milliseconds": 7.752791000000592,
+    "evaluations": 108,
+    "milliseconds": 8.425361000000464,
     "minimal": true,
     "original": {
       "p": "[14 15]"
@@ -677,8 +677,8 @@
   },
   {
     "cases": 1623,
-    "evaluations": 95,
-    "milliseconds": 7.6871770000002115,
+    "evaluations": 107,
+    "milliseconds": 8.387229999999413,
     "minimal": true,
     "original": {
       "p": "[11 8]"
@@ -690,8 +690,8 @@
   },
   {
     "cases": 1109,
-    "evaluations": 200,
-    "milliseconds": 15.147469999999608,
+    "evaluations": 212,
+    "milliseconds": 16.054609999999414,
     "minimal": true,
     "original": {
       "p": "[24489 24487]"
@@ -703,8 +703,8 @@
   },
   {
     "cases": 38,
-    "evaluations": 208,
-    "milliseconds": 16.069197999999396,
+    "evaluations": 220,
+    "milliseconds": 16.381231999999635,
     "minimal": true,
     "original": {
       "p": "[25 28]"
@@ -716,8 +716,8 @@
   },
   {
     "cases": 31,
-    "evaluations": 142,
-    "milliseconds": 11.074075999999877,
+    "evaluations": 154,
+    "milliseconds": 11.836794999999789,
     "minimal": true,
     "original": {
       "p": "[14 13]"
@@ -729,8 +729,8 @@
   },
   {
     "cases": 211,
-    "evaluations": 203,
-    "milliseconds": 15.596923000000373,
+    "evaluations": 215,
+    "milliseconds": 16.221833000000352,
     "minimal": true,
     "original": {
       "p": "[33 31]"
@@ -742,8 +742,8 @@
   },
   {
     "cases": 670,
-    "evaluations": 211,
-    "milliseconds": 16.08976599999945,
+    "evaluations": 223,
+    "milliseconds": 16.688607999999938,
     "minimal": true,
     "original": {
       "p": "[50 46]"
@@ -755,8 +755,8 @@
   },
   {
     "cases": 615,
-    "evaluations": 145,
-    "milliseconds": 11.605821999999932,
+    "evaluations": 157,
+    "milliseconds": 12.137919999999802,
     "minimal": true,
     "original": {
       "p": "[13 12]"
@@ -768,8 +768,8 @@
   },
   {
     "cases": 1519,
-    "evaluations": 100,
-    "milliseconds": 7.834233999999718,
+    "evaluations": 112,
+    "milliseconds": 8.72668600000015,
     "minimal": true,
     "original": {
       "p": "[10 6]"
@@ -781,8 +781,8 @@
   },
   {
     "cases": 1429,
-    "evaluations": 157,
-    "milliseconds": 12.021310999999812,
+    "evaluations": 169,
+    "milliseconds": 12.941195000000683,
     "minimal": true,
     "original": {
       "p": "[23 21]"
@@ -794,8 +794,8 @@
   },
   {
     "cases": 972,
-    "evaluations": 211,
-    "milliseconds": 16.02593600000013,
+    "evaluations": 223,
+    "milliseconds": 16.901226999999963,
     "minimal": true,
     "original": {
       "p": "[255 254]"
@@ -807,8 +807,8 @@
   },
   {
     "cases": 80,
-    "evaluations": 143,
-    "milliseconds": 10.928922999999813,
+    "evaluations": 155,
+    "milliseconds": 11.86276399999997,
     "minimal": true,
     "original": {
       "p": "[11 12]"
@@ -820,8 +820,8 @@
   },
   {
     "cases": 429,
-    "evaluations": 95,
-    "milliseconds": 7.389198999999458,
+    "evaluations": 107,
+    "milliseconds": 8.326084999999317,
     "minimal": true,
     "original": {
       "p": "[11 9]"
@@ -833,8 +833,8 @@
   },
   {
     "cases": 61,
-    "evaluations": 147,
-    "milliseconds": 11.375541000000489,
+    "evaluations": 159,
+    "milliseconds": 12.17776400000048,
     "minimal": true,
     "original": {
       "p": "[19 16]"
@@ -846,8 +846,8 @@
   },
   {
     "cases": 1796,
-    "evaluations": 143,
-    "milliseconds": 11.056873000000245,
+    "evaluations": 155,
+    "milliseconds": 12.035236000000005,
     "minimal": true,
     "original": {
       "p": "[13 14]"
@@ -859,8 +859,8 @@
   },
   {
     "cases": 267,
-    "evaluations": 258,
-    "milliseconds": 19.418635000000073,
+    "evaluations": 270,
+    "milliseconds": 20.315967000000157,
     "minimal": true,
     "original": {
       "p": "[31 33]"
@@ -872,8 +872,8 @@
   },
   {
     "cases": 616,
-    "evaluations": 142,
-    "milliseconds": 10.973828000000019,
+    "evaluations": 154,
+    "milliseconds": 11.928155999999746,
     "minimal": true,
     "original": {
       "p": "[11 12]"
@@ -885,8 +885,8 @@
   },
   {
     "cases": 1643,
-    "evaluations": 158,
-    "milliseconds": 12.175438999999955,
+    "evaluations": 170,
+    "milliseconds": 12.826550000000658,
     "minimal": true,
     "original": {
       "p": "[59 57]"
@@ -898,8 +898,8 @@
   },
   {
     "cases": 42,
-    "evaluations": 142,
-    "milliseconds": 11.012429999999185,
+    "evaluations": 154,
+    "milliseconds": 11.67121499999979,
     "minimal": true,
     "original": {
       "p": "[12 15]"
@@ -911,8 +911,8 @@
   },
   {
     "cases": 1886,
-    "evaluations": 150,
-    "milliseconds": 11.508530000000405,
+    "evaluations": 162,
+    "milliseconds": 12.479249000000081,
     "minimal": true,
     "original": {
       "p": "[15 14]"
@@ -924,8 +924,8 @@
   },
   {
     "cases": 105,
-    "evaluations": 91,
-    "milliseconds": 7.152755999999982,
+    "evaluations": 103,
+    "milliseconds": 8.037524999999768,
     "minimal": true,
     "original": {
       "p": "[10 8]"
@@ -937,8 +937,8 @@
   },
   {
     "cases": 1216,
-    "evaluations": 150,
-    "milliseconds": 11.55842299999943,
+    "evaluations": 162,
+    "milliseconds": 13.972537000000784,
     "minimal": true,
     "original": {
       "p": "[13 10]"
@@ -950,8 +950,8 @@
   },
   {
     "cases": 166,
-    "evaluations": 181,
-    "milliseconds": 13.988787999999808,
+    "evaluations": 193,
+    "milliseconds": 14.837339000000505,
     "minimal": true,
     "original": {
       "p": "[15 18]"
@@ -963,8 +963,8 @@
   },
   {
     "cases": 73,
-    "evaluations": 134,
-    "milliseconds": 10.50196300000028,
+    "evaluations": 146,
+    "milliseconds": 11.385688999999921,
     "minimal": true,
     "original": {
       "p": "[13 11]"
@@ -976,8 +976,8 @@
   },
   {
     "cases": 799,
-    "evaluations": 45,
-    "milliseconds": 3.717627000000334,
+    "evaluations": 57,
+    "milliseconds": 4.667217000000612,
     "minimal": true,
     "original": {
       "p": "[10 6]"
@@ -989,8 +989,8 @@
   },
   {
     "cases": 1862,
-    "evaluations": 193,
-    "milliseconds": 14.792184000000042,
+    "evaluations": 205,
+    "milliseconds": 15.667845000000291,
     "minimal": true,
     "original": {
       "p": "[28 25]"
@@ -1002,8 +1002,8 @@
   },
   {
     "cases": 1512,
-    "evaluations": 143,
-    "milliseconds": 11.104922999999545,
+    "evaluations": 155,
+    "milliseconds": 11.955997999999468,
     "minimal": true,
     "original": {
       "p": "[14 13]"
@@ -1015,8 +1015,8 @@
   },
   {
     "cases": 175,
-    "evaluations": 193,
-    "milliseconds": 14.699320000000071,
+    "evaluations": 205,
+    "milliseconds": 15.4624400000003,
     "minimal": true,
     "original": {
       "p": "[18 19]"
@@ -1028,8 +1028,8 @@
   },
   {
     "cases": 2900,
-    "evaluations": 141,
-    "milliseconds": 10.859143000000238,
+    "evaluations": 153,
+    "milliseconds": 11.909971999999769,
     "minimal": true,
     "original": {
       "p": "[15 13]"
@@ -1041,8 +1041,8 @@
   },
   {
     "cases": 53,
-    "evaluations": 128,
-    "milliseconds": 10.460485000000297,
+    "evaluations": 140,
+    "milliseconds": 11.045792999999193,
     "minimal": true,
     "original": {
       "p": "[14 10]"
@@ -1054,8 +1054,8 @@
   },
   {
     "cases": 735,
-    "evaluations": 151,
-    "milliseconds": 11.590864000000423,
+    "evaluations": 163,
+    "milliseconds": 12.250811000000361,
     "minimal": true,
     "original": {
       "p": "[29 33]"
@@ -1067,8 +1067,8 @@
   },
   {
     "cases": 1234,
-    "evaluations": 149,
-    "milliseconds": 11.44955000000003,
+    "evaluations": 161,
+    "milliseconds": 12.181972000000485,
     "minimal": true,
     "original": {
       "p": "[15 12]"
@@ -1080,8 +1080,8 @@
   },
   {
     "cases": 1535,
-    "evaluations": 186,
-    "milliseconds": 14.063037000000556,
+    "evaluations": 198,
+    "milliseconds": 14.754643999999928,
     "minimal": true,
     "original": {
       "p": "[1727 1725]"
@@ -1093,8 +1093,8 @@
   },
   {
     "cases": 716,
-    "evaluations": 150,
-    "milliseconds": 11.45698300000042,
+    "evaluations": 162,
+    "milliseconds": 12.22210700000037,
     "minimal": true,
     "original": {
       "p": "[10 14]"
@@ -1106,8 +1106,8 @@
   },
   {
     "cases": 416,
-    "evaluations": 143,
-    "milliseconds": 11.109120999999611,
+    "evaluations": 155,
+    "milliseconds": 11.836223999999618,
     "minimal": true,
     "original": {
       "p": "[47 50]"
@@ -1119,8 +1119,8 @@
   },
   {
     "cases": 78,
-    "evaluations": 146,
-    "milliseconds": 11.231740999999573,
+    "evaluations": 158,
+    "milliseconds": 12.047039000000481,
     "minimal": true,
     "original": {
       "p": "[15 18]"
@@ -1132,8 +1132,8 @@
   },
   {
     "cases": 2134,
-    "evaluations": 90,
-    "milliseconds": 7.167884000000235,
+    "evaluations": 102,
+    "milliseconds": 7.990136000000092,
     "minimal": true,
     "original": {
       "p": "[10 7]"
@@ -1145,8 +1145,8 @@
   },
   {
     "cases": 264,
-    "evaluations": 89,
-    "milliseconds": 7.097461999999943,
+    "evaluations": 101,
+    "milliseconds": 8.0607180000003,
     "minimal": true,
     "original": {
       "p": "[11 7]"
@@ -1158,8 +1158,8 @@
   },
   {
     "cases": 261,
-    "evaluations": 87,
-    "milliseconds": 6.9319119999997625,
+    "evaluations": 99,
+    "milliseconds": 7.790380999999513,
     "minimal": true,
     "original": {
       "p": "[12 8]"
@@ -1171,8 +1171,8 @@
   },
   {
     "cases": 97,
-    "evaluations": 145,
-    "milliseconds": 11.120682999999687,
+    "evaluations": 157,
+    "milliseconds": 11.91860800000022,
     "minimal": true,
     "original": {
       "p": "[14 10]"
@@ -1184,8 +1184,8 @@
   },
   {
     "cases": 255,
-    "evaluations": 208,
-    "milliseconds": 15.869803000000182,
+    "evaluations": 220,
+    "milliseconds": 16.541712999999625,
     "minimal": true,
     "original": {
       "p": "[26 28]"
@@ -1197,8 +1197,8 @@
   },
   {
     "cases": 381,
-    "evaluations": 150,
-    "milliseconds": 11.746615999999932,
+    "evaluations": 162,
+    "milliseconds": 12.232045000000191,
     "minimal": true,
     "original": {
       "p": "[15 13]"
@@ -1210,8 +1210,8 @@
   },
   {
     "cases": 1300,
-    "evaluations": 146,
-    "milliseconds": 11.379878999999704,
+    "evaluations": 158,
+    "milliseconds": 11.981074999999564,
     "minimal": true,
     "original": {
       "p": "[16 18]"
@@ -1223,8 +1223,8 @@
   },
   {
     "cases": 770,
-    "evaluations": 93,
-    "milliseconds": 7.446938000000181,
+    "evaluations": 105,
+    "milliseconds": 8.136559999999626,
     "minimal": true,
     "original": {
       "p": "[10 6]"
@@ -1236,8 +1236,8 @@
   },
   {
     "cases": 663,
-    "evaluations": 106,
-    "milliseconds": 8.32722699999966,
+    "evaluations": 118,
+    "milliseconds": 8.943752000000416,
     "minimal": true,
     "original": {
       "p": "[244 245]"
@@ -1249,8 +1249,8 @@
   },
   {
     "cases": 757,
-    "evaluations": 145,
-    "milliseconds": 11.239644999999854,
+    "evaluations": 157,
+    "milliseconds": 11.813200999999829,
     "minimal": true,
     "original": {
       "p": "[10 12]"
@@ -1262,8 +1262,8 @@
   },
   {
     "cases": 454,
-    "evaluations": 136,
-    "milliseconds": 10.868449999999363,
+    "evaluations": 148,
+    "milliseconds": 11.724144000000436,
     "minimal": true,
     "original": {
       "p": "[13 16]"
@@ -1275,8 +1275,8 @@
   },
   {
     "cases": 828,
-    "evaluations": 209,
-    "milliseconds": 16.040925000000428,
+    "evaluations": 221,
+    "milliseconds": 16.854809999999887,
     "minimal": true,
     "original": {
       "p": "[30 31]"
@@ -1288,8 +1288,8 @@
   },
   {
     "cases": 314,
-    "evaluations": 211,
-    "milliseconds": 16.160749000000862,
+    "evaluations": 223,
+    "milliseconds": 16.630388999999468,
     "minimal": true,
     "original": {
       "p": "[241 242]"
