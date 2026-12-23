@@ -45,3 +45,4 @@ This is also the hardest to find a falsifying sample in the first place.
 |           | [Difference2.elm](/pbt-libraries/elm-test/src/Challenge/Difference2.elm)                                        | [difference2.md](/pbt-libraries/elm-test/reports/difference2.md)                                    |
 |           | [Difference3.elm](/pbt-libraries/elm-test/src/Challenge/Difference3.elm)                                        | [difference3.md](/pbt-libraries/elm-test/reports/difference3.md)                                    |
 | Exhaust   | [Difference.swift](/pbt-libraries/exhaust/src/Sources/ExhaustRunner/Challenges/Difference.swift)                | [difference.md](/pbt-libraries/exhaust/reports/difference.md)                                       |
+| Elle std/check | [difference.lisp](/pbt-libraries/elle/challenges/difference.lisp) | [difference.md](/pbt-libraries/elle/reports/difference.md) |

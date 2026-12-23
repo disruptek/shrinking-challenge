@@ -17,3 +17,4 @@ The expected smallest falsified sample is `[1, 0]`.
 | CsCheck    | [ShrinkingChallengeTests.cs](/pbt-libraries/cscheck/ShrinkingChallengeTests.cs#L190)                      | [coupling.md](/pbt-libraries/cscheck/reports/coupling.md)    |
 | elm-test   | [Coupling.elm](/pbt-libraries/elm-test/src/Challenge/Coupling.elm)                                        | [coupling.md](/pbt-libraries/elm-test/reports/coupling.md)   |
 | Exhaust    | [Coupling.swift](/pbt-libraries/exhaust/src/Sources/ExhaustRunner/Challenges/Coupling.swift)              | [coupling.md](/pbt-libraries/exhaust/reports/coupling.md)    |
+| Elle std/check | [coupling.lisp](/pbt-libraries/elle/challenges/coupling.lisp) | [coupling.md](/pbt-libraries/elle/reports/coupling.md) |

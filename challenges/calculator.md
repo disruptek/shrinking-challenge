@@ -24,3 +24,4 @@ One of the possible difficulties that might come up is the shrinking of recursiv
 | CsCheck    | [ShrinkingChallengeTests.cs](/pbt-libraries/cscheck/ShrinkingChallengeTests.cs#L60)                             | [calculator.md](/pbt-libraries/cscheck/reports/calculator.md)       |
 | elm-test   | [Calculator.elm](/pbt-libraries/elm-test/src/Challenge/Calculator.elm)                                          | [calculator.md](/pbt-libraries/elm-test/reports/calculator.md)      |
 | Exhaust    | [Calculator.swift](/pbt-libraries/exhaust/src/Sources/ExhaustRunner/Challenges/Calculator.swift)                | [calculator.md](/pbt-libraries/exhaust/reports/calculator.md)       |
+| Elle std/check | [calculator.lisp](/pbt-libraries/elle/challenges/calculator.lisp) | [calculator.md](/pbt-libraries/elle/reports/calculator.md) |

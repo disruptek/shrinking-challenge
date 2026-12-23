@@ -25,3 +25,4 @@ The expected smallest falsified sample is `([0, 0], 0)`.
 | CsCheck    | [ShrinkingChallengeTests.cs](/pbt-libraries/cscheck/ShrinkingChallengeTests.cs#L205)                      | [deletion.md](/pbt-libraries/cscheck/reports/deletion.md)    |
 | elm-test   | [Deletion.elm](/pbt-libraries/elm-test/src/Challenge/Deletion.elm)                                        | [deletion.md](/pbt-libraries/elm-test/reports/deletion.md)   |
 | Exhaust    | [Deletion.swift](/pbt-libraries/exhaust/src/Sources/ExhaustRunner/Challenges/Deletion.swift)              | [deletion.md](/pbt-libraries/exhaust/reports/deletion.md)    |
+| Elle std/check | [deletion.lisp](/pbt-libraries/elle/challenges/deletion.lisp) | [deletion.md](/pbt-libraries/elle/reports/deletion.md) |

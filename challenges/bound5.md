@@ -24,3 +24,4 @@ which would look somethink like `([-32768], [-1], [], [], [])`.
 | CsCheck    | [ShrinkingChallengeTests.cs](/pbt-libraries/cscheck/ShrinkingChallengeTests.cs#L12)                 | [bound5.md](/pbt-libraries/cscheck/reports/bound5.md)    |
 | elm-test   | [Bound5.elm](/pbt-libraries/elm-test/src/Challenge/Bound5.elm)                                      | [bound5.md](/pbt-libraries/elm-test/reports/bound5.md)   |
 | Exhaust    | [Bound5.swift](/pbt-libraries/exhaust/src/Sources/ExhaustRunner/Challenges/Bound5.swift)            | [bound5.md](/pbt-libraries/exhaust/reports/bound5.md)    |
+| Elle std/check | [bound5.lisp](/pbt-libraries/elle/challenges/bound5.lisp) | [bound5.md](/pbt-libraries/elle/reports/bound5.md) |

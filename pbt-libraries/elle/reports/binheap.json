@@ -1,0 +1,1302 @@
+[
+  {
+    "cases": 3,
+    "evaluations": 290,
+    "milliseconds": 168.33028,
+    "minimal": true,
+    "original": {
+      "p": "[2065842327 nil [2065842327 [2112708207 [2135115147 nil nil] nil] [2093382695 [2112350814 nil nil] [2115242295 nil nil]]]]"
+    },
+    "seed": 1,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]"
+    }
+  },
+  {
+    "cases": 3,
+    "evaluations": 260,
+    "milliseconds": 122.74309000000002,
+    "minimal": true,
+    "original": {
+      "p": "[1863207851 [1930513074 [1952286864 [2002372536 nil [2054964698 nil nil]] nil] [2142678434 [2145619091 [2146844748 nil nil] [2146224769 nil nil]] [2143897347 [2145436164 nil nil] [2145342467 nil nil]]]] [1989808435 [2084587686 nil [2116278972 nil [2138851068 nil nil]]] [2001332733 nil nil]]]"
+    },
+    "seed": 2,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 3,
+    "evaluations": 249,
+    "milliseconds": 94.58998400000002,
+    "minimal": true,
+    "original": {
+      "p": "[2128295014 [2131042924 [2143940833 [2146208802 [2146208802 nil nil] [2147148254 nil nil]] [2146408856 [2146665336 nil nil] [2147002492 nil nil]]] nil] [2137778259 [2142292251 [2144317641 nil [2147288108 nil nil]] [2147483647 nil nil]] nil]]"
+    },
+    "seed": 3,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 3,
+    "evaluations": 253,
+    "milliseconds": 76.574649,
+    "minimal": true,
+    "original": {
+      "p": "[1694710296 [1927701758 [1954531329 [2077107743 nil nil] [2058718399 nil nil]] [2054044826 [2056467120 nil nil] nil]] nil]"
+    },
+    "seed": 4,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 5,
+    "evaluations": 299,
+    "milliseconds": 95.45497499999995,
+    "minimal": true,
+    "original": {
+      "p": "[163349475 [569558760 [1088781754 [1979895086 nil nil] [1753737126 nil nil]] [1137372509 [1253151240 nil nil] [1445116359 nil nil]]] [750481517 [2098586682 [2139946278 nil nil] nil] [1540450132 [1707130141 nil nil] [1730291415 nil nil]]]]"
+    },
+    "seed": 5,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]"
+    }
+  },
+  {
+    "cases": 6,
+    "evaluations": 193,
+    "milliseconds": 47.011350999999976,
+    "minimal": true,
+    "original": {
+      "p": "[1803966146 [1835749661 [2115384873 nil nil] [1860760690 nil nil]] [2033162042 [2115729605 nil nil] [2074674908 nil nil]]]"
+    },
+    "seed": 6,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 8,
+    "evaluations": 277,
+    "milliseconds": 79.42316800000005,
+    "minimal": true,
+    "original": {
+      "p": "[0 nil [1424731585 [2091968303 [2112134549 nil nil] [2107766272 nil nil]] [1947910213 [2115578733 nil nil] [1983949900 nil nil]]]]"
+    },
+    "seed": 7,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]"
+    }
+  },
+  {
+    "cases": 6,
+    "evaluations": 209,
+    "milliseconds": 58.07304300000005,
+    "minimal": true,
+    "original": {
+      "p": "[1249303275 nil [1686855002 [1988594746 nil nil] [1952299456 [2021436057 [2021436057 nil nil] nil] [2115541499 [2127039928 nil nil] nil]]]]"
+    },
+    "seed": 8,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 10,
+    "evaluations": 221,
+    "milliseconds": 62.07245799999994,
+    "minimal": true,
+    "original": {
+      "p": "[933571588 [1839496877 [2129736710 [2136453610 nil nil] [2142518722 nil nil]] [2031658577 [2133803761 nil nil] [2044944412 nil nil]]] [956286464 [1547943677 [1777313041 nil nil] [1837782384 nil nil]] nil]]"
+    },
+    "seed": 9,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 3,
+    "evaluations": 295,
+    "milliseconds": 85.31698399999999,
+    "minimal": true,
+    "original": {
+      "p": "[314477144 nil [502026033 [707747341 [1871505236 nil nil] [1496088913 nil nil]] [1532932172 [2145772168 nil nil] [2025620744 nil nil]]]]"
+    },
+    "seed": 10,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 6,
+    "evaluations": 226,
+    "milliseconds": 74.36137099999995,
+    "minimal": true,
+    "original": {
+      "p": "[0 [1571328041 [1613112135 [1855601154 [1947520972 nil nil] [2048029980 nil nil]] [1711404921 [1941361305 nil nil] [1888252812 nil nil]]] [2042393479 [2042393479 nil [2042393479 nil nil]] [2083807100 [2138531574 nil nil] [2094710348 nil nil]]]] [0 [1160117325 [1712773805 [1784026597 nil nil] [1807725049 nil nil]] nil] nil]]"
+    },
+    "seed": 11,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 4,
+    "evaluations": 253,
+    "milliseconds": 67.17699499999996,
+    "minimal": true,
+    "original": {
+      "p": "[443982481 [1769773190 [2029784948 [2105754306 nil nil] [2144160691 nil nil]] nil] [2145952109 [2146981105 [2147332826 nil nil] nil] [2146199529 [2147117308 nil nil] [2147004006 nil nil]]]]"
+    },
+    "seed": 12,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 3,
+    "evaluations": 229,
+    "milliseconds": 105.47941300000008,
+    "minimal": true,
+    "original": {
+      "p": "[539632215 [1176431265 [1910838296 [1970032936 [2063545158 nil nil] nil] [2034789771 [2049942762 nil nil] [2137859934 nil nil]]] [1583898103 [1718130336 [2071340057 nil nil] [1733064022 nil nil]] [1583898103 [1755056737 nil nil] [1810715731 nil nil]]]] [2147483647 [2147483647 [2147483647 [2147483647 nil nil] nil] [2147483647 [2147483647 nil nil] nil]] [2147483647 [2147483647 nil [2147483647 nil nil]] nil]]]"
+    },
+    "seed": 13,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 2,
+    "evaluations": 295,
+    "milliseconds": 87.92769700000002,
+    "minimal": true,
+    "original": {
+      "p": "[492913501 [710786611 [1043193031 [1870400656 nil nil] [2147483647 nil nil]] [2086789061 [2091331159 nil nil] [2140873065 nil nil]]] [829071383 [894305749 nil [1619764274 nil nil]] [999640901 [2147483647 nil nil] [1588984337 nil nil]]]]"
+    },
+    "seed": 14,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]"
+    }
+  },
+  {
+    "cases": 4,
+    "evaluations": 286,
+    "milliseconds": 83.1827839999999,
+    "minimal": true,
+    "original": {
+      "p": "[655989667 [655989667 [655989667 [1486080582 nil nil] [2041249363 nil nil]] nil] [1528793095 [1618794763 [2120095056 nil nil] nil] [1741472458 [1801684049 nil nil] [2131348976 nil nil]]]]"
+    },
+    "seed": 15,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]"
+    }
+  },
+  {
+    "cases": 5,
+    "evaluations": 348,
+    "milliseconds": 94.44825800000012,
+    "minimal": true,
+    "original": {
+      "p": "[86210252 [555974335 [1391171995 [1891519734 nil nil] [1426857888 nil nil]] [1389338243 nil [2056225495 nil nil]]] [1050040248 [1786159948 [1973247864 nil nil] [1794087617 nil nil]] nil]]"
+    },
+    "seed": 16,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 5,
+    "evaluations": 270,
+    "milliseconds": 73.1600590000001,
+    "minimal": true,
+    "original": {
+      "p": "[461466125 [2147483647 [2147483647 [2147483647 nil nil] [2147483647 nil nil]] nil] [836100580 [836100580 nil nil] [984354477 [2112887407 nil nil] [1909346934 nil nil]]]]"
+    },
+    "seed": 17,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 5,
+    "evaluations": 276,
+    "milliseconds": 81.85552600000001,
+    "minimal": true,
+    "original": {
+      "p": "[1077804476 [2147483647 [2147483647 [2147483647 nil nil] [2147483647 nil nil]] [2147483647 [2147483647 nil nil] [2147483647 nil nil]]] [1818465380 [1839464963 [1870185409 nil nil] [2013247517 nil nil]] [1838923363 nil [1922099032 nil nil]]]]"
+    },
+    "seed": 18,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]"
+    }
+  },
+  {
+    "cases": 3,
+    "evaluations": 193,
+    "milliseconds": 43.98680200000005,
+    "minimal": true,
+    "original": {
+      "p": "[1751337091 [1980444526 [2095344075 nil nil] nil] [2072349569 [2119392467 nil nil] [2120383206 nil nil]]]"
+    },
+    "seed": 19,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 3,
+    "evaluations": 275,
+    "milliseconds": 80.457236,
+    "minimal": true,
+    "original": {
+      "p": "[0 nil [1852358991 [2039278418 [2062903593 nil [2062903593 nil nil]] [2100662314 [2143301984 nil nil] nil]] [2104729111 [2120386293 [2136554840 nil nil] [2124916266 nil nil]] nil]]]"
+    },
+    "seed": 20,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 3,
+    "evaluations": 279,
+    "milliseconds": 73.63764500000003,
+    "minimal": true,
+    "original": {
+      "p": "[177584104 nil [2089831399 [2109017025 [2121319197 nil nil] nil] [2147483647 [2147483647 nil nil] nil]]]"
+    },
+    "seed": 21,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 3,
+    "evaluations": 232,
+    "milliseconds": 64.96642199999991,
+    "minimal": true,
+    "original": {
+      "p": "[1319546992 [1804843672 nil [2085159929 [2113881536 nil [2142349682 nil nil]] [2135477656 nil [2146644609 nil nil]]]] [1623522876 [1637856696 nil [1932944770 [2031107390 nil nil] nil]] nil]]"
+    },
+    "seed": 22,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 5,
+    "evaluations": 295,
+    "milliseconds": 91.99176399999986,
+    "minimal": true,
+    "original": {
+      "p": "[766176537 [1808218452 [2146976805 [2147188776 [2147188776 nil nil] nil] [2147338711 nil [2147483647 nil nil]]] [2129897421 [2140355206 [2147347578 nil nil] [2141003292 nil nil]] [2132559649 [2133467029 nil nil] [2132559649 nil nil]]]] [1549608534 [1903948714 [2067703539 [2114484845 nil nil] [2131929781 nil nil]] [2028228150 nil [2028228150 nil nil]]] nil]]"
+    },
+    "seed": 23,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 2,
+    "evaluations": 251,
+    "milliseconds": 73.18205000000022,
+    "minimal": true,
+    "original": {
+      "p": "[201326602 [201326602 [489249447 nil [1487583073 nil nil]] [321176195 [437883665 nil nil] [1393933935 nil nil]]] [201326602 [686216174 nil [2066178510 nil nil]] nil]]"
+    },
+    "seed": 24,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]"
+    }
+  },
+  {
+    "cases": 5,
+    "evaluations": 220,
+    "milliseconds": 70.48909299999994,
+    "minimal": true,
+    "original": {
+      "p": "[0 [2147483647 [2147483647 [2147483647 nil nil] [2147483647 [2147483647 nil nil] [2147483647 nil nil]]] [2147483647 [2147483647 nil [2147483647 nil nil]] nil]] [0 [1433641967 [1573056642 [1846961747 nil nil] [2044024259 nil nil]] [2118776896 [2118776896 nil nil] [2136146115 nil nil]]] nil]]"
+    },
+    "seed": 25,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 3,
+    "evaluations": 256,
+    "milliseconds": 68.784258,
+    "minimal": true,
+    "original": {
+      "p": "[1781559952 nil [1938417802 [1949348493 [1993725039 nil nil] [2077634222 nil nil]] [2119513274 [2128830277 nil nil] [2122147073 nil nil]]]]"
+    },
+    "seed": 26,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 9,
+    "evaluations": 405,
+    "milliseconds": 107.90377699999976,
+    "minimal": true,
+    "original": {
+      "p": "[1546306054 [1783440797 nil [2103088686 nil [2122296070 nil nil]]] [1546306054 [2147483647 nil [2147483647 nil nil]] nil]]"
+    },
+    "seed": 27,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 2,
+    "evaluations": 409,
+    "milliseconds": 112.97472100000006,
+    "minimal": true,
+    "original": {
+      "p": "[1198042441 [1369376773 [1539474830 nil [1998631257 nil [2042514793 nil nil]]] nil] [1575597016 nil [2147483647 nil [2147483647 [2147483647 nil nil] nil]]]]"
+    },
+    "seed": 28,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 3,
+    "evaluations": 276,
+    "milliseconds": 71.08726399999998,
+    "minimal": true,
+    "original": {
+      "p": "[1334843843 [1712955471 [1845723986 [1857327393 nil nil] nil] nil] [1334843843 nil [1637104467 [1673441254 nil nil] [1662939799 nil nil]]]]"
+    },
+    "seed": 29,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 4,
+    "evaluations": 794,
+    "milliseconds": 282.5744909999996,
+    "minimal": true,
+    "original": {
+      "p": "[588109846 [681402718 [1611953737 [1852723478 [2090993969 nil nil] [1957221946 nil nil]] nil] [2012740835 nil [2057164048 nil [2076512758 nil nil]]]] [1333702016 nil [1826543270 [2011102148 [2020557135 nil nil] [2080781038 nil nil]] [1968712126 [2084689237 nil nil] [1981263248 nil nil]]]]]"
+    },
+    "seed": 30,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]]"
+    }
+  },
+  {
+    "cases": 7,
+    "evaluations": 267,
+    "milliseconds": 84.70466700000001,
+    "minimal": true,
+    "original": {
+      "p": "[1659026722 [1720602825 [1925602291 [1925602291 [2123886164 nil nil] [2063962993 nil nil]] [1971861850 [2007235421 nil nil] [2092136105 nil nil]]] [1821201685 nil [2044421944 [2138160969 nil nil] [2104762233 nil nil]]]] nil]"
+    },
+    "seed": 31,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 2,
+    "evaluations": 222,
+    "milliseconds": 77.03951999999958,
+    "minimal": true,
+    "original": {
+      "p": "[938638164 [1542722406 [2056211040 nil [2129323479 nil nil]] nil] [1222936372 [1826614761 nil [1832769072 nil nil]] [1494743104 nil nil]]]"
+    },
+    "seed": 32,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 7,
+    "evaluations": 225,
+    "milliseconds": 57.938941000000185,
+    "minimal": true,
+    "original": {
+      "p": "[1690481189 [1958878051 [1970777941 nil [2029114541 nil nil]] [1958878051 nil [2050675037 nil nil]]] [2111795303 [2137089989 [2137090216 nil nil] nil] [2141120378 [2143103474 nil nil] [2141284679 nil nil]]]]"
+    },
+    "seed": 33,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 5,
+    "evaluations": 397,
+    "milliseconds": 138.1937980000001,
+    "minimal": true,
+    "original": {
+      "p": "[593298151 [1727849733 [1871067186 [1932327929 [1959863020 nil nil] nil] [1964753790 [2032312177 nil nil] [2147483647 nil nil]]] [2101990716 [2128684158 [2130039971 nil nil] [2132586168 nil nil]] [2129816648 nil [2141527947 nil nil]]]] nil]"
+    },
+    "seed": 34,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]]"
+    }
+  },
+  {
+    "cases": 2,
+    "evaluations": 394,
+    "milliseconds": 98.23414299999999,
+    "minimal": true,
+    "original": {
+      "p": "[1266834938 [1672489792 nil [1719384028 [1825924049 nil nil] nil]] [1769897942 [2136089694 nil nil] [1786089313 [1803173353 nil nil] [1956512743 nil nil]]]]"
+    },
+    "seed": 35,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 2,
+    "evaluations": 224,
+    "milliseconds": 75.45583200000027,
+    "minimal": true,
+    "original": {
+      "p": "[828543090 [1803413295 [1873738504 [2055756287 nil nil] nil] [1839799075 nil [2026901145 nil nil]]] nil]"
+    },
+    "seed": 36,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 9,
+    "evaluations": 397,
+    "milliseconds": 132.08784399999996,
+    "minimal": true,
+    "original": {
+      "p": "[2047736355 nil [2129643958 [2143887687 [2143887687 [2147483647 nil nil] [2146579215 nil nil]] [2144583024 [2146900436 nil nil] [2144694319 nil nil]]] [2129643958 [2145959782 nil nil] [2130768218 nil [2130973610 nil nil]]]]]"
+    },
+    "seed": 37,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]]"
+    }
+  },
+  {
+    "cases": 8,
+    "evaluations": 262,
+    "milliseconds": 77.78993699999992,
+    "minimal": true,
+    "original": {
+      "p": "[1807101638 [1882613304 [2017335066 [2125297850 [2126599177 nil nil] [2147483647 nil nil]] [2017822266 nil [2147483647 nil nil]]] [2147483647 nil [2147483647 nil [2147483647 nil nil]]]] [1822607972 [2033491104 [2090668291 [2098042402 nil nil] [2090668291 nil nil]] nil] [2007326474 [2075603335 nil [2075603335 nil nil]] [2141115665 [2145505418 nil nil] [2146063647 nil nil]]]]]"
+    },
+    "seed": 38,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 2,
+    "evaluations": 268,
+    "milliseconds": 73.40193300000041,
+    "minimal": true,
+    "original": {
+      "p": "[628780604 [1624671775 [2011292525 nil [2098081254 nil nil]] [1624671775 [1749922408 nil nil] [1815644478 nil nil]]] [1054853748 [1786902257 [2131082947 nil nil] [2002449517 nil nil]] [2147483647 [2147483647 nil nil] [2147483647 nil nil]]]]"
+    },
+    "seed": 39,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]"
+    }
+  },
+  {
+    "cases": 2,
+    "evaluations": 219,
+    "milliseconds": 62.766549000000005,
+    "minimal": true,
+    "original": {
+      "p": "[1544952131 nil [1624528165 [1792314060 nil [1870983307 [1875756510 nil nil] [2011535599 nil nil]]] [1844326487 [2139638415 [2145230288 nil nil] nil] [2050557770 nil [2080700140 nil nil]]]]]"
+    },
+    "seed": 40,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 8,
+    "evaluations": 289,
+    "milliseconds": 75.21657300000007,
+    "minimal": true,
+    "original": {
+      "p": "[1395648274 [1523748703 [2051769115 [2107847602 nil nil] [2136823311 nil nil]] nil] [1871948179 nil nil]]"
+    },
+    "seed": 41,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 5,
+    "evaluations": 246,
+    "milliseconds": 88.77384300000024,
+    "minimal": true,
+    "original": {
+      "p": "[1235049548 nil [1497794650 [1631764869 [2055429450 [2147483647 nil nil] [2064940505 nil nil]] [1864828068 [2118597477 nil nil] [2009985615 nil nil]]] [1715256904 [1908382339 [2147483647 nil nil] [2064840547 nil nil]] [2117351723 [2147483647 nil nil] [2124841890 nil nil]]]]]"
+    },
+    "seed": 42,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 4,
+    "evaluations": 380,
+    "milliseconds": 103.84525100000008,
+    "minimal": true,
+    "original": {
+      "p": "[2022297065 [2027729897 nil [2075682162 nil [2117979594 nil nil]]] [2064395734 [2130981205 [2130981205 nil nil] nil] [2124601957 [2127864671 nil nil] nil]]]"
+    },
+    "seed": 43,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]"
+    }
+  },
+  {
+    "cases": 2,
+    "evaluations": 255,
+    "milliseconds": 66.04937199999972,
+    "minimal": true,
+    "original": {
+      "p": "[1378112308 [1465737911 [2074727766 [2075664655 nil nil] [2120406457 nil nil]] [1995736752 [1995736752 nil nil] nil]] [2086897240 [2124054911 nil nil] [2124764311 nil [2139466335 nil nil]]]]"
+    },
+    "seed": 44,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 2,
+    "evaluations": 193,
+    "milliseconds": 43.547107000000196,
+    "minimal": true,
+    "original": {
+      "p": "[2116235282 [2140333622 [2146202977 nil nil] [2147430069 nil nil]] [2116235282 [2134957190 nil nil] nil]]"
+    },
+    "seed": 45,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 8,
+    "evaluations": 375,
+    "milliseconds": 118.9075810000002,
+    "minimal": true,
+    "original": {
+      "p": "[433549886 [2120363899 [2134634475 [2135798737 nil [2147483647 nil nil]] [2142675212 nil nil]] [2143699227 [2144898989 [2146763091 nil nil] [2147389504 nil nil]] nil]] [2062633741 [2144588809 [2146999471 [2147356729 nil nil] nil] [2146058560 [2146197099 nil nil] [2146407645 nil nil]]] nil]]"
+    },
+    "seed": 46,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]]"
+    }
+  },
+  {
+    "cases": 4,
+    "evaluations": 296,
+    "milliseconds": 85.37833900000003,
+    "minimal": true,
+    "original": {
+      "p": "[0 [1636832116 [2019993568 [2144550598 nil nil] [2042039488 nil nil]] [1636832116 [1652416267 nil nil] [1945699156 nil nil]]] [588848135 nil nil]]"
+    },
+    "seed": 47,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]"
+    }
+  },
+  {
+    "cases": 5,
+    "evaluations": 411,
+    "milliseconds": 135.32481000000018,
+    "minimal": true,
+    "original": {
+      "p": "[1031929800 [1690964344 [2102080912 [2125836690 [2141940613 nil nil] [2144362035 nil nil]] [2111182499 [2118372423 nil nil] [2130085176 nil nil]]] [1885279465 nil nil]] [1933728582 nil nil]]"
+    },
+    "seed": 48,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]]"
+    }
+  },
+  {
+    "cases": 3,
+    "evaluations": 259,
+    "milliseconds": 69.98787399999972,
+    "minimal": true,
+    "original": {
+      "p": "[0 [1089852382 [1313316788 [1313316788 nil nil] [1324701818 nil nil]] [1089852382 [1752459433 nil nil] [2147483647 nil nil]]] [2147483647 [2147483647 [2147483647 nil nil] nil] [2147483647 [2147483647 nil nil] [2147483647 nil nil]]]]"
+    },
+    "seed": 49,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 4,
+    "evaluations": 261,
+    "milliseconds": 75.38300500000084,
+    "minimal": true,
+    "original": {
+      "p": "[546740902 [1787578921 [2119765784 [2132579777 [2136885907 nil nil] [2141889208 nil nil]] [2127801988 [2137401660 nil nil] nil]] [2025945712 nil [2060763267 [2123616707 nil nil] [2138390664 nil nil]]]] nil]"
+    },
+    "seed": 50,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 2,
+    "evaluations": 284,
+    "milliseconds": 76.23673600000025,
+    "minimal": true,
+    "original": {
+      "p": "[248750544 nil [333164568 [1310818369 [2057662768 nil nil] nil] [2147483647 [2147483647 nil nil] [2147483647 nil nil]]]]"
+    },
+    "seed": 51,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 5,
+    "evaluations": 356,
+    "milliseconds": 114.80386000000031,
+    "minimal": true,
+    "original": {
+      "p": "[2108481798 [2108631435 nil nil] [2135963799 [2145607774 [2146471961 [2146915002 nil nil] nil] [2147179575 nil [2147448380 nil nil]]] [2138763326 [2143964059 [2144583105 nil nil] [2146298805 nil nil]] [2142140515 [2142140515 nil nil] [2144922849 nil nil]]]]]"
+    },
+    "seed": 52,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]]"
+    }
+  },
+  {
+    "cases": 6,
+    "evaluations": 370,
+    "milliseconds": 92.92933099999968,
+    "minimal": true,
+    "original": {
+      "p": "[64427500 [314419502 [650639461 [2063305714 nil nil] [2094309604 nil nil]] [781630762 [1805639860 nil nil] [1806638521 nil nil]]] [2147483647 [2147483647 [2147483647 nil nil] [2147483647 nil nil]] [2147483647 [2147483647 nil nil] [2147483647 nil nil]]]]"
+    },
+    "seed": 53,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 2,
+    "evaluations": 344,
+    "milliseconds": 85.8821230000002,
+    "minimal": true,
+    "original": {
+      "p": "[1814156199 [1827015011 [2022953030 nil nil] [1944363264 [2063575688 nil nil] [1959314591 nil nil]]] [2136920041 [2147483647 [2147483647 nil nil] [2147483647 nil nil]] [2137206839 [2145733579 nil nil] [2144962094 nil nil]]]]"
+    },
+    "seed": 54,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 4,
+    "evaluations": 376,
+    "milliseconds": 119.75821500000006,
+    "minimal": true,
+    "original": {
+      "p": "[1305215773 [2147483647 nil [2147483647 [2147483647 [2147483647 nil nil] [2147483647 nil nil]] [2147483647 [2147483647 nil nil] [2147483647 nil nil]]]] [1870116382 [1961531427 [2030008180 [2113592122 nil nil] [2137484613 nil nil]] [2042957337 [2085216619 nil nil] nil]] [1979012756 [2019047822 [2026213015 nil nil] nil] [2111385622 [2111385622 nil nil] [2125901899 nil nil]]]]]"
+    },
+    "seed": 55,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]]"
+    }
+  },
+  {
+    "cases": 3,
+    "evaluations": 251,
+    "milliseconds": 61.01267200000038,
+    "minimal": true,
+    "original": {
+      "p": "[2147211530 nil [2147243069 [2147266617 [2147483647 nil nil] nil] [2147359199 [2147449129 nil nil] [2147467109 nil nil]]]]"
+    },
+    "seed": 56,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 3,
+    "evaluations": 282,
+    "milliseconds": 72.63198999999965,
+    "minimal": true,
+    "original": {
+      "p": "[0 [1116181784 [1170613253 [1551279843 nil nil] nil] [1241432918 [1730634060 nil nil] nil]] [785970644 nil [1653670429 [2107163029 nil nil] [1918319617 nil nil]]]]"
+    },
+    "seed": 57,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 2,
+    "evaluations": 255,
+    "milliseconds": 59.864260000000336,
+    "minimal": true,
+    "original": {
+      "p": "[17562189 [1676220871 nil [1729059136 [2026006259 nil nil] [1729059136 nil nil]]] [778854613 [1095820677 [2147483647 nil nil] nil] nil]]"
+    },
+    "seed": 58,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 5,
+    "evaluations": 283,
+    "milliseconds": 75.97694900000019,
+    "minimal": true,
+    "original": {
+      "p": "[1105481426 [1860071391 [2142088755 nil [2144389747 nil nil]] [1863524084 [1956489251 nil nil] [2147483647 nil nil]]] [1253642603 [1253642603 [1253642603 nil nil] nil] [1274542276 [1274542276 nil nil] [1669253265 nil nil]]]]"
+    },
+    "seed": 59,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]"
+    }
+  },
+  {
+    "cases": 3,
+    "evaluations": 283,
+    "milliseconds": 74.83289400000004,
+    "minimal": true,
+    "original": {
+      "p": "[1683731308 [1996473859 [2058332046 [2091006921 nil nil] [2075361467 nil nil]] [2063351543 nil [2066028664 nil nil]]] nil]"
+    },
+    "seed": 60,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]"
+    }
+  },
+  {
+    "cases": 3,
+    "evaluations": 279,
+    "milliseconds": 73.3208310000002,
+    "minimal": true,
+    "original": {
+      "p": "[822802976 [1671460495 nil [1716233907 [1865840427 nil nil] [2089540054 nil nil]]] nil]"
+    },
+    "seed": 61,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]"
+    }
+  },
+  {
+    "cases": 3,
+    "evaluations": 247,
+    "milliseconds": 58.92709299999943,
+    "minimal": true,
+    "original": {
+      "p": "[2101688415 [2113959980 [2122675946 nil nil] [2142861390 nil [2147483647 [2147483647 nil nil] [2147483647 nil nil]]]] nil]"
+    },
+    "seed": 62,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 3,
+    "evaluations": 400,
+    "milliseconds": 128.77267999999998,
+    "minimal": true,
+    "original": {
+      "p": "[197306906 [1228063411 [1591884784 [1708556914 [2124597285 nil nil] nil] [2079344039 [2118938654 nil nil] [2145272433 nil nil]]] [2147483647 nil [2147483647 [2147483647 nil nil] nil]]] [1159558045 [2090817689 [2110835547 [2114294694 nil nil] [2120297718 nil nil]] [2098816716 [2123306648 nil nil] [2139490366 nil nil]]] [1159558045 nil [1337701673 nil [2147483647 nil nil]]]]]"
+    },
+    "seed": 63,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]]"
+    }
+  },
+  {
+    "cases": 2,
+    "evaluations": 390,
+    "milliseconds": 131.4963649999994,
+    "minimal": true,
+    "original": {
+      "p": "[1687287757 nil [2096557547 [2132652919 [2136490201 nil [2143836778 nil nil]] [2145553321 [2146211742 nil nil] [2147279361 nil nil]]] [2098613090 nil [2137052020 nil [2147483647 nil nil]]]]]"
+    },
+    "seed": 64,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]]"
+    }
+  },
+  {
+    "cases": 4,
+    "evaluations": 283,
+    "milliseconds": 71.76209900000075,
+    "minimal": true,
+    "original": {
+      "p": "[943883301 [1549130947 [1702006668 [1796475540 nil nil] nil] nil] [975776945 [1838419768 [2059705326 nil nil] [1930636833 nil nil]] nil]]"
+    },
+    "seed": 65,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 4,
+    "evaluations": 675,
+    "milliseconds": 202.68635200000062,
+    "minimal": true,
+    "original": {
+      "p": "[1250411567 [1980721352 nil [2009988278 [2122204851 nil nil] [2079172978 nil nil]]] [1878640204 nil [2093052805 [2145183860 nil nil] [2127456805 nil nil]]]]"
+    },
+    "seed": 66,
+    "shrunk": {
+      "p": "[0 [0 nil [0 [1 nil nil] nil]] [0 nil nil]]"
+    }
+  },
+  {
+    "cases": 7,
+    "evaluations": 361,
+    "milliseconds": 95.00289800000061,
+    "minimal": true,
+    "original": {
+      "p": "[0 [139845966 [1166201698 [1166201698 nil nil] [1351423333 nil nil]] nil] [2053349494 [2109585729 [2139177368 nil nil] nil] [2080358314 [2143503453 nil nil] [2142824934 nil nil]]]]"
+    },
+    "seed": 67,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]"
+    }
+  },
+  {
+    "cases": 4,
+    "evaluations": 456,
+    "milliseconds": 133.62855100000016,
+    "minimal": true,
+    "original": {
+      "p": "[208902900 [342775625 [1004782674 [1985678938 nil nil] [1732441231 [1732441231 nil nil] [1951075830 nil nil]]] nil] [1142009295 [1142009295 nil [1715768981 [1715768981 nil nil] [1783800046 nil nil]]] [2052268901 nil [2135284156 nil [2140347439 nil nil]]]]]"
+    },
+    "seed": 68,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 3,
+    "evaluations": 303,
+    "milliseconds": 80.6154930000007,
+    "minimal": true,
+    "original": {
+      "p": "[1948207513 [2134680320 [2140065806 [2147387766 nil nil] [2141541665 nil nil]] [2141565427 [2143284068 nil nil] [2143582846 nil nil]]] nil]"
+    },
+    "seed": 69,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]"
+    }
+  },
+  {
+    "cases": 3,
+    "evaluations": 314,
+    "milliseconds": 91.57892999999984,
+    "minimal": true,
+    "original": {
+      "p": "[550292751 nil [805284283 [2045309099 [2052242984 [2086811518 nil nil] [2068605614 nil nil]] [2099145407 [2132488737 nil nil] nil]] [1650828191 [1751927017 [2037065513 nil nil] [1834107241 nil nil]] nil]]]"
+    },
+    "seed": 70,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 2,
+    "evaluations": 235,
+    "milliseconds": 68.83237800000063,
+    "minimal": true,
+    "original": {
+      "p": "[454188614 [1975636046 [2009932940 [2022511539 [2083961841 nil nil] [2065036553 nil nil]] [2062077259 [2145691045 nil nil] [2145004612 nil nil]]] [2135779228 [2142588217 nil [2143959056 nil nil]] [2138642215 [2140124308 nil nil] [2145886865 nil nil]]]] [1697863841 [2147483647 [2147483647 nil [2147483647 nil nil]] [2147483647 [2147483647 nil nil] nil]] nil]]"
+    },
+    "seed": 71,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 5,
+    "evaluations": 340,
+    "milliseconds": 91.54198100000066,
+    "minimal": true,
+    "original": {
+      "p": "[907627310 nil [1785568245 [1792112477 [2111491706 [2127362033 nil nil] [2111491706 nil nil]] [1874805965 [1992350584 nil nil] nil]] [1913892907 [1913892907 nil [2058322375 nil nil]] nil]]]"
+    },
+    "seed": 72,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 11,
+    "evaluations": 345,
+    "milliseconds": 101.26423299999931,
+    "minimal": true,
+    "original": {
+      "p": "[1698702562 [1716057558 nil [1719755034 nil [1887705129 [2047885929 nil nil] [1946491364 nil nil]]]] [2136324634 [2136324634 [2141162498 [2143429663 nil nil] [2142661923 nil nil]] [2139391228 nil [2147092686 nil nil]]] nil]]"
+    },
+    "seed": 73,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 6,
+    "evaluations": 303,
+    "milliseconds": 82.48686999999944,
+    "minimal": true,
+    "original": {
+      "p": "[1412806154 [1744063011 nil [1890401363 nil nil]] [1633283766 [1969821391 [2110663675 [2132660278 nil nil] [2111161119 nil nil]] [2092521869 [2092521869 nil nil] nil]] [1740552006 [2147483647 [2147483647 nil nil] nil] [1809136257 nil nil]]]]"
+    },
+    "seed": 74,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 4,
+    "evaluations": 251,
+    "milliseconds": 59.671878999999706,
+    "minimal": true,
+    "original": {
+      "p": "[548574813 [1493896839 nil [1770083577 [1829562449 nil nil] nil]] [769682302 [1015705490 [1256137790 nil nil] nil] [1372071778 [1703642660 nil nil] [1944459884 nil nil]]]]"
+    },
+    "seed": 75,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 3,
+    "evaluations": 299,
+    "milliseconds": 83.12039700000007,
+    "minimal": true,
+    "original": {
+      "p": "[835230778 [1174204201 [1174204201 [1395131615 nil nil] [1184000487 nil nil]] [1652188249 [2092288040 nil nil] [2104121378 nil nil]]] [1816528969 [2112727186 [2139539561 nil nil] [2118172856 nil nil]] [1920422173 [2000028517 nil nil] [2018350675 nil nil]]]]"
+    },
+    "seed": 76,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]"
+    }
+  },
+  {
+    "cases": 4,
+    "evaluations": 267,
+    "milliseconds": 66.71457800000002,
+    "minimal": true,
+    "original": {
+      "p": "[1003175785 [1693601145 [2141289557 nil nil] nil] [1872780087 [1955647208 nil nil] nil]]"
+    },
+    "seed": 77,
+    "shrunk": {
+      "p": "[0 [0 [1 nil nil] nil] [0 nil nil]]"
+    }
+  },
+  {
+    "cases": 9,
+    "evaluations": 609,
+    "milliseconds": 177.24369700000065,
+    "minimal": true,
+    "original": {
+      "p": "[490298635 [1281539748 [1471105024 [1565284916 nil nil] [1812942703 nil nil]] [1498221032 nil [2022775499 nil nil]]] [1347570999 [1580507989 [2147483647 nil nil] nil] [2135033526 [2145662630 nil nil] nil]]]"
+    },
+    "seed": 78,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]"
+    }
+  },
+  {
+    "cases": 9,
+    "evaluations": 288,
+    "milliseconds": 73.01790300000022,
+    "minimal": true,
+    "original": {
+      "p": "[352461755 [1903348641 nil nil] [508622548 [622069079 [622069079 nil nil] [640327819 nil nil]] [1207030348 [1722585788 nil nil] nil]]]"
+    },
+    "seed": 79,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 2,
+    "evaluations": 385,
+    "milliseconds": 122.4881309999999,
+    "minimal": true,
+    "original": {
+      "p": "[42722805 nil [1081715271 [1081715271 nil [1398925340 [1493672327 nil nil] [1585782822 nil nil]]] [1202534045 [1448540109 [1922607917 nil nil] [2026026343 nil nil]] [1771032316 [1771032316 nil nil] [1813631872 nil nil]]]]]"
+    },
+    "seed": 80,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]]"
+    }
+  },
+  {
+    "cases": 2,
+    "evaluations": 250,
+    "milliseconds": 73.42619799999994,
+    "minimal": true,
+    "original": {
+      "p": "[554027062 [1845158391 [1928189096 [2009433469 [2141881363 nil nil] nil] [1950070734 [2017114770 nil nil] [1980062042 nil nil]]] [2049748823 [2147483647 nil nil] [2117347755 [2146877475 nil nil] [2135324873 nil nil]]]] [1362798071 nil nil]]"
+    },
+    "seed": 81,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 3,
+    "evaluations": 217,
+    "milliseconds": 53.339731000000334,
+    "minimal": true,
+    "original": {
+      "p": "[1720780969 [1720780969 [2139296949 nil [2139766567 nil nil]] [2050916252 [2118373572 nil nil] [2147483647 nil nil]]] nil]"
+    },
+    "seed": 82,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 4,
+    "evaluations": 414,
+    "milliseconds": 141.7263789999996,
+    "minimal": true,
+    "original": {
+      "p": "[1023695869 [1141199181 [1644685397 [1796883267 [1858634970 nil nil] [2136147425 nil nil]] nil] [1336389667 [1999622881 [2027187774 nil nil] [2045064108 nil nil]] [2079313108 [2142922532 nil nil] [2144429315 nil nil]]]] [1623107199 [2052272749 [2109717642 [2122010879 nil nil] [2114016910 nil nil]] nil] [1788823146 nil [1916269467 [2125231958 nil nil] [2057716856 nil nil]]]]]"
+    },
+    "seed": 83,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]]"
+    }
+  },
+  {
+    "cases": 4,
+    "evaluations": 268,
+    "milliseconds": 84.58729700000056,
+    "minimal": true,
+    "original": {
+      "p": "[630890554 [2038572848 [2081420299 [2137291132 [2137291132 nil nil] [2137291132 nil nil]] [2134998747 [2140963010 nil nil] [2141768126 nil nil]]] [2102673618 [2139948656 [2147483647 nil nil] [2144527594 nil nil]] nil]] nil]"
+    },
+    "seed": 84,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 9,
+    "evaluations": 394,
+    "milliseconds": 109.41733399999976,
+    "minimal": true,
+    "original": {
+      "p": "[368080607 [889609139 nil [1414804947 [1627159465 nil [1671298002 nil nil]] [1414804947 nil [2137693065 nil nil]]]] [2039532440 nil [2107263202 nil [2121747235 nil [2134722555 nil nil]]]]]"
+    },
+    "seed": 85,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 4,
+    "evaluations": 221,
+    "milliseconds": 63.60121400000018,
+    "minimal": true,
+    "original": {
+      "p": "[1541530536 [1607221921 nil [2080698659 [2107445605 [2116394327 nil nil] [2115384394 nil nil]] [2105745747 nil nil]]] [1572162274 [2013569925 nil [2013569925 [2013569925 nil nil] [2072707664 nil nil]]] [1628794118 [2053195814 [2104189861 nil nil] [2075633575 nil nil]] [1628794118 [1628794118 nil nil] [1732763559 nil nil]]]]]"
+    },
+    "seed": 86,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 3,
+    "evaluations": 387,
+    "milliseconds": 126.48097500000065,
+    "minimal": true,
+    "original": {
+      "p": "[463475916 [485565181 [748503188 [1837821767 [1963281086 nil nil] nil] [748503188 [1630693729 nil nil] [2136981898 nil nil]]] nil] [1394521348 [2044741434 [2129240637 [2147456492 nil nil] [2137301206 nil nil]] [2115751763 [2115751763 nil nil] [2147483647 nil nil]]] [1953758250 [1987089091 [2110913736 nil nil] [2143516146 nil nil]] nil]]]"
+    },
+    "seed": 87,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]]"
+    }
+  },
+  {
+    "cases": 2,
+    "evaluations": 368,
+    "milliseconds": 114.63746699999966,
+    "minimal": true,
+    "original": {
+      "p": "[1217017327 [1790735756 [2014217140 [2069509369 nil [2147483647 nil nil]] [2014217140 [2147483647 nil nil] nil]] nil] [1446239400 [1955012584 [1991132853 [2010289708 nil nil] [2038654947 nil nil]] [1966069616 [2025259221 nil nil] [2049885911 nil nil]]] nil]]"
+    },
+    "seed": 88,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]]"
+    }
+  },
+  {
+    "cases": 2,
+    "evaluations": 219,
+    "milliseconds": 63.0057070000003,
+    "minimal": true,
+    "original": {
+      "p": "[38950774 nil [946680360 [1121737138 [1990384168 [2115863162 nil nil] [2086199333 nil nil]] [2127424232 nil [2134063493 nil nil]]] [1722986120 [2147483647 nil [2147483647 nil nil]] [1921382002 [2140555762 nil nil] [1990626544 nil nil]]]]]"
+    },
+    "seed": 89,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 2,
+    "evaluations": 285,
+    "milliseconds": 77.21050099999971,
+    "minimal": true,
+    "original": {
+      "p": "[1845636708 [2064836139 [2141044512 [2144395785 nil nil] [2146027815 nil nil]] [2142784893 nil nil]] [2034685287 [2103131476 [2103131476 nil nil] nil] [2034685287 [2076709323 nil nil] [2147483647 nil nil]]]]"
+    },
+    "seed": 90,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]"
+    }
+  },
+  {
+    "cases": 2,
+    "evaluations": 230,
+    "milliseconds": 57.20098799999995,
+    "minimal": true,
+    "original": {
+      "p": "[263493843 [1241426984 nil nil] [1701058273 [1813898379 nil [1813898379 nil nil]] [1979604271 [2045388902 nil nil] [1994699617 nil nil]]]]"
+    },
+    "seed": 91,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 10,
+    "evaluations": 391,
+    "milliseconds": 120.96119000000094,
+    "minimal": true,
+    "original": {
+      "p": "[1143334637 [2147483647 nil [2147483647 [2147483647 nil nil] [2147483647 nil [2147483647 nil nil]]]] [1934656586 [1943345403 [2002381220 nil [2112182498 nil nil]] [2101684855 nil [2147483647 nil nil]]] [2020810812 [2077153339 [2147483647 nil nil] [2128959283 nil nil]] [2090411558 [2096667055 nil nil] nil]]]]"
+    },
+    "seed": 92,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]]"
+    }
+  },
+  {
+    "cases": 2,
+    "evaluations": 312,
+    "milliseconds": 85.05119600000022,
+    "minimal": true,
+    "original": {
+      "p": "[1225134996 [1686123305 [1749234703 [1971544266 nil nil] [2139616168 nil nil]] [1880628662 [2070161958 nil nil] [2088939823 nil nil]]] [1609524879 [1732497157 [1938303017 nil nil] nil] nil]]"
+    },
+    "seed": 93,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]"
+    }
+  },
+  {
+    "cases": 2,
+    "evaluations": 258,
+    "milliseconds": 64.29391200000012,
+    "minimal": true,
+    "original": {
+      "p": "[399269769 nil [1958059218 [2072048053 [2130853452 nil nil] [2146983351 nil nil]] [2000292736 [2117493301 nil nil] [2065590928 nil nil]]]]"
+    },
+    "seed": 94,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 2,
+    "evaluations": 272,
+    "milliseconds": 70.93765400000152,
+    "minimal": true,
+    "original": {
+      "p": "[0 [477163603 [2147483647 [2147483647 nil nil] [2147483647 nil nil]] [1382748469 [1514523238 nil nil] [1413241668 nil nil]]] [0 [10199853 [1410449539 nil nil] [1267021760 nil nil]] [1626364383 [2147483647 nil nil] nil]]]"
+    },
+    "seed": 95,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 3,
+    "evaluations": 288,
+    "milliseconds": 72.38797200000135,
+    "minimal": true,
+    "original": {
+      "p": "[603982216 [722215005 [1208501996 [1798675869 nil nil] nil] [1283458830 nil [2113125739 nil nil]]] nil]"
+    },
+    "seed": 96,
+    "shrunk": {
+      "p": "[0 nil [0 [0 nil nil] [1 nil nil]]]"
+    }
+  },
+  {
+    "cases": 2,
+    "evaluations": 282,
+    "milliseconds": 75.61811599999935,
+    "minimal": true,
+    "original": {
+      "p": "[1519880054 [1768976219 [1963266395 [1963266395 nil nil] [2031636405 nil nil]] [1776593284 [1916497224 nil nil] nil]] [1679257356 [1809271667 [2094149065 nil nil] [1915803123 nil nil]] [2118109003 [2118109003 nil nil] [2147345204 nil nil]]]]"
+    },
+    "seed": 97,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]"
+    }
+  },
+  {
+    "cases": 4,
+    "evaluations": 291,
+    "milliseconds": 77.45902599999965,
+    "minimal": true,
+    "original": {
+      "p": "[1949851446 [2137920014 [2141359379 [2141926944 nil nil] [2142368183 nil nil]] [2142791872 [2143935981 nil nil] [2147124165 nil nil]]] nil]"
+    },
+    "seed": 98,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]"
+    }
+  },
+  {
+    "cases": 5,
+    "evaluations": 281,
+    "milliseconds": 75.07083999999864,
+    "minimal": true,
+    "original": {
+      "p": "[1941107139 [1954614769 [2052946789 [2111162295 nil nil] nil] [2052435398 [2120063037 nil nil] [2140647058 nil nil]]] [2033873235 [2051697015 [2069364841 nil nil] [2147483647 nil nil]] [2057927541 [2059270555 nil nil] [2089024236 nil nil]]]]"
+    },
+    "seed": 99,
+    "shrunk": {
+      "p": "[0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]"
+    }
+  },
+  {
+    "cases": 5,
+    "evaluations": 306,
+    "milliseconds": 85.6120770000004,
+    "minimal": true,
+    "original": {
+      "p": "[188428559 [1930941624 [2064142281 nil [2076819545 nil nil]] [2080984108 [2112186761 nil nil] [2144449449 nil nil]]] [2089966959 [2120373382 nil [2144969976 nil nil]] [2127475672 [2139346162 nil nil] nil]]]"
+    },
+    "seed": 100,
+    "shrunk": {
+      "p": "[0 [0 nil [0 [1 nil nil] nil]] [0 nil nil]]"
+    }
+  }
+]

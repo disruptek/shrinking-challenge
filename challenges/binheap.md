@@ -19,4 +19,5 @@ This is essentially because small examples are "too sparse", so it's very hard t
 | CsCheck   | [ShrinkingChallengeTests.cs](/pbt-libraries/cscheck/ShrinkingChallengeTests.cs#L128)                   | [binheap.md](/pbt-libraries/cscheck/reports/binheap.md)   |
 | elm-test  | [BinHeap.elm](/pbt-libraries/elm-test/src/Challenge/BinHeap.elm)                                       | [binHeap.md](/pbt-libraries/elm-test/reports/binHeap.md)  |
 | Exhaust   | [BinaryHeap.swift](/pbt-libraries/exhaust/src/Sources/ExhaustRunner/Challenges/BinaryHeap.swift)       | [binaryHeap.md](/pbt-libraries/exhaust/reports/binaryHeap.md) |
+| Elle std/check | [binheap.lisp](/pbt-libraries/elle/challenges/binheap.lisp) | [binheap.md](/pbt-libraries/elle/reports/binheap.md) |
 

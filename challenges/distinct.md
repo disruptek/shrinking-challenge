@@ -22,3 +22,4 @@ The expected smallest falsified sample is `[0, 1, -1]` or `[0, 1, 2]`.
 | CsCheck    | [ShrinkingChallengeTests.cs](/pbt-libraries/cscheck/ShrinkingChallengeTests.cs#L218)                      | [distinct.md](/pbt-libraries/cscheck/reports/distinct.md)    |
 | elm-test   | [Distinct.elm](/pbt-libraries/elm-test/src/Challenge/Distinct.elm)                                        | [distinct.md](/pbt-libraries/elm-test/reports/distinct.md)   |
 | Exhaust    | [Distinct.swift](/pbt-libraries/exhaust/src/Sources/ExhaustRunner/Challenges/Distinct.swift)              | [distinct.md](/pbt-libraries/exhaust/reports/distinct.md)    |
+| Elle std/check | [distinct.lisp](/pbt-libraries/elle/challenges/distinct.lisp) | [distinct.md](/pbt-libraries/elle/reports/distinct.md) |
