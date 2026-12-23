@@ -5,7 +5,7 @@
 (fn [stats]
   (def reports "/pbt-libraries/elle/reports/")
   (def most-rows 10)
-  (def most-characters 120)
+  (def kept-characters 50)
 
   ; ── numbers and names ─────────────────────────────────────────────────
   (defn percent [n of]
@@ -20,10 +20,12 @@
     (string n " " noun (if (= n 1) "" "s")))
 
   (defn code [text]
-    "TEXT as Markdown code, cut to most-characters."
-    (if (> (length text) most-characters)
-      (string "`" (slice text 0 most-characters) "…`")
-      (string "`" text "`")))
+    "TEXT as Markdown code. A long text keeps kept-characters at each end."
+    (let [n (length text)]
+      (if (> n (* 2 kept-characters))
+        (string "`" (slice text 0 kept-characters) " … "
+                (slice text (- n kept-characters)) "`")
+        (string "`" text "`"))))
 
   (defn column [records k]
     "The field K of each record."
