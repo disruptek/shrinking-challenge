@@ -12,8 +12,9 @@
 
 (def expected
   {"binheap" {:smallest [0 nil [0 [0 nil nil] [1 nil nil]]]
-              :fails [[3 [4 [9 nil nil] [5 nil nil]] nil]]
-              :passes [nil [0 nil nil] [1 [2 nil nil] [3 nil nil]]]}
+              :fails [[3 [4 [5 nil nil] [9 nil nil]] nil]]
+              :passes [nil [0 nil nil] [1 [2 nil nil] [3 nil nil]]
+                       [3 [4 [9 nil nil] [5 nil nil]] nil]]}
    "bound5" {:smallest [[] [] [] [-1] [-32768]]
              :fails [[[-20000] [-20000] [] [] []] [[1 32767] [] [-1] [] []]]
              :passes [[[] [] [] [] []] [[255] [255] [255] [255] [255]]
