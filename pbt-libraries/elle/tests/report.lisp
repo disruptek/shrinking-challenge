@@ -62,7 +62,8 @@
 (assert (string/contains? whole "1 distinct counterexample across 1 failing run"))
 
 ; Many distinct results take ten rows, and a count of the rest. A long value
-; ends in an ellipsis, and the JSON holds it whole.
+; loses its middle, and keeps the end that tells it from the next. The JSON
+; holds it whole.
 (def many
   (->array (map (fn [i] (record (string "[" i "]") true)) (range 100 113))))
 (def many-text (report:markdown c many "x"))
@@ -71,9 +72,12 @@
           (string/split many-text "\n")))
 (assert (= 10 (length rows)))
 (assert (string/contains? many-text "3 more"))
-(def cut (report:markdown c [(record (string/repeat "x" 500) true)] "x"))
-(assert (string/contains? cut "…`"))
-(assert (not (string/contains? cut (string/repeat "x" 200))))
+(def long-value (string "[1" (string/repeat " 0" 250) " 900]"))
+(def cut (report:markdown c [(record long-value true)] "x"))
+(assert (string/contains? cut "`[1 0 0") "a long value keeps its start")
+(assert (string/contains? cut "0 900]`") "and its end")
+(assert (string/contains? cut "…"))
+(assert (not (string/contains? cut (string/repeat " 0" 100))))
 
 ; ── JSON ──────────────────────────────────────────────────────────────
 ; The other libraries nest each value under the name of its parameter.
