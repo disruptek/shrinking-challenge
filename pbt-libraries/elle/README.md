@@ -45,6 +45,9 @@ Each run tests at most 100 random cases, and the shrinker keeps its default limi
 
 `check:run` normally tests every small case before any random one. That finds several of these
 counterexamples already shrunk, so each run here sets `:depth 0`, which leaves only the case whose choices are all 0.
+It then normally tests cases that hold pairs of edges, such as the least and the greatest integer.
+Many seeds would fail first on the same few of them, so each run here sets `:pairs 0`, which leaves them out.
+So a failing run starts from a random case, unless the case of zeros fails.
 
 | Field of a JSON record | Holds |
 |---|---|
@@ -67,8 +70,8 @@ running at once. They include the JIT's warm-up. Everything else in a record rep
 
 - The smallest counterexample is the simplest one in the order of `std/check`. For `bound5` that is
   `[[] [] [] [-1] [-32768]]`, because an empty array is simpler and -1 is simpler than -32768.
-- `check:int` draws uniformly, and almost never draws two close integers from a wide range.
-  So `difference` draws a magnitude `w` from 0 to 30 first, then an integer from 1 to 2^(w+1) less one.
+- Two close integers are rare in a wide range, and `difference` needs them to fail.
+  So it draws a magnitude `w` from 0 to 30 first, then an integer from 1 to 2^(w+1) less one.
   Ranges that do not overlap, from 2^w up, shrink worse: many runs then end on pairs such as `[16 17]`.
 - `lengthlist` draws the length and binds the array to it, as the challenge asks.
   Deleting an element alone then leaves the length too high, and lowering the length alone drops the last element.
@@ -78,7 +81,7 @@ running at once. They include the JIT's warm-up. Everything else in a record rep
 
 ## Running the Challenges
 
-Put `elle` on the `PATH`, and work in `pbt-libraries/elle`.
+Put `elle` on the `PATH`, and work in `pbt-libraries/elle`. The `check:run` of that `elle` must take `:pairs`.
 
 ```sh
 elle run.lisp                       # every challenge, then the summary
