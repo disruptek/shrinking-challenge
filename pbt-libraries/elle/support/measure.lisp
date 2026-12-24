@@ -24,8 +24,8 @@
           (assign began (clock/monotonic))
           (assign evaluations 1))
         (if returned? answer (error answer))))
-    (let [r (check:run (c :generator) watched :depth 0 :trials trials :seed seed
-                       :shrinks limit)
+    (let [r (check:run (c :generator) watched :depth 0 :pairs 0 :trials trials
+                       :seed seed :shrinks limit)
           ended (clock/monotonic)]
       (when (= :generator (get r :failed-in))
         (error {:error :generator-failed
