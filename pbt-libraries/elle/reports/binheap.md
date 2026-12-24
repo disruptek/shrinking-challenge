@@ -4,15 +4,16 @@ This report was generated with Elle 2.0.0. It covers [this challenge](/challenge
 
 ## Normalization
 
-std/check produced 3 distinct counterexamples across 100 failing runs:
+std/check produced 4 distinct counterexamples across 100 failing runs:
 
 | Prevalence | Counterexample |
 |---|---|
-| 96% | `[0 nil [0 [0 nil nil] [1 nil nil]]]` |
-| 3% | `[0 [0 [1 nil nil] nil] [0 nil nil]]` |
-| 1% | `[0 nil [0 nil [0 [0 nil nil] [1 nil nil]]]]` |
+| 93% | `[0 nil [0 [0 nil nil] [1 nil nil]]]` |
+| 5% | `[0 [0 [1 nil nil] nil] [0 nil nil]]` |
+| 1% | `[0 [0 [1211873 nil nil] nil] [1138432 nil nil]]` |
+| 1% | `[0 [0 [741493 nil nil] nil] [0 nil nil]]` |
 
-96% of the runs reached the smallest counterexample, `[0 nil [0 [0 nil nil] [1 nil nil]]]`.
+93% of the runs reached the smallest counterexample, `[0 nil [0 [0 nil nil] [1 nil nil]]]`.
 The limit of candidates stopped the shrinker in 2 of 100 runs.
 
 See [every run](/pbt-libraries/elle/reports/binheap.json), with its first failing value.
@@ -21,9 +22,9 @@ See [every run](/pbt-libraries/elle/reports/binheap.json), with its first failin
 
 | Metric | Min | Max | Median | Mean | 95% CI |
 |---|---|---|---|---|---|
-| Evaluations | 260 | 1001 | 503.5 | 561.4 | 524.6–598.3 |
-| Shrinking time (ms) | 52.46 | 339.44 | 120.81 | 141.29 | 129.65–152.92 |
-| Cases to failure | 2 | 11 | 3.5 | 4.2 | 3.7–4.6 |
+| Evaluations | 184 | 1001 | 349.5 | 379.2 | 351.5–406.9 |
+| Shrinking time (ms) | 41.11 | 347.49 | 89.92 | 107.93 | 97.14–118.73 |
+| Cases to failure | 2 | 18 | 4.0 | 4.8 | 4.1–5.5 |
 
 [How a run is measured](/pbt-libraries/elle/README.md) says what each metric counts.
 

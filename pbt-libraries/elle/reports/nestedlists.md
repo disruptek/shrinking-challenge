@@ -11,7 +11,6 @@ std/check produced 1 distinct counterexample across 100 failing runs:
 | 100% | `[[0 0 0 0 0 0 0 0 0 0 0]]` |
 
 100% of the runs reached the smallest counterexample, `[[0 0 0 0 0 0 0 0 0 0 0]]`.
-The limit of candidates stopped the shrinker in 1 of 100 runs.
 
 See [every run](/pbt-libraries/elle/reports/nestedlists.json), with its first failing value.
 
@@ -19,9 +18,9 @@ See [every run](/pbt-libraries/elle/reports/nestedlists.json), with its first fa
 
 | Metric | Min | Max | Median | Mean | 95% CI |
 |---|---|---|---|---|---|
-| Evaluations | 430 | 1001 | 497.0 | 511.1 | 499.7–522.6 |
-| Shrinking time (ms) | 39.45 | 189.82 | 46.10 | 53.58 | 49.58–57.58 |
-| Cases to failure | 2 | 48 | 13.5 | 14.9 | 12.9–16.9 |
+| Evaluations | 253 | 469 | 318.5 | 320.8 | 314.9–326.6 |
+| Shrinking time (ms) | 29.05 | 186.24 | 38.70 | 46.05 | 42.00–50.10 |
+| Cases to failure | 2 | 40 | 11.5 | 13.0 | 11.3–14.6 |
 
 [How a run is measured](/pbt-libraries/elle/README.md) says what each metric counts.
 

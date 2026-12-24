@@ -18,9 +18,9 @@ See [every run](/pbt-libraries/elle/reports/difference_must_not_be_small.json), 
 
 | Metric | Min | Max | Median | Mean | 95% CI |
 |---|---|---|---|---|---|
-| Evaluations | 57 | 270 | 156.0 | 157.0 | 149.6–164.4 |
-| Shrinking time (ms) | 4.67 | 28.84 | 12.26 | 13.35 | 12.56–14.13 |
-| Cases to failure | 13 | 5262 | 494.0 | 754.4 | 595.2–913.7 |
+| Evaluations | 100 | 204 | 130.5 | 133.8 | 129.8–137.9 |
+| Shrinking time (ms) | 10.42 | 62.48 | 15.59 | 18.20 | 16.52–19.88 |
+| Cases to failure | 3 | 377 | 61.0 | 80.9 | 66.3–95.5 |
 
 [How a run is measured](/pbt-libraries/elle/README.md) says what each metric counts.
 

@@ -36,7 +36,7 @@ The tests here use it to show that each generator makes the smallest known count
 
 The [summary](/pbt-libraries/elle/reports/summary.md) holds one row for each report.
 Eleven of the thirteen properties shrink to the smallest counterexample in every run.
-`bound5` does in 99% of the runs, and `binheap` in 96%.
+`deletion` does in 99% of the runs, and `binheap` in 93%.
 
 ## How a Run Is Measured
 
@@ -64,7 +64,8 @@ It also leaves out a candidate that a filter in the generator rejects, because t
 A candidate that the property itself skips counts.
 
 The times are from an AMD Ryzen 9 7950X under Linux, with a release build of Elle and all the challenges
-running at once. They include the JIT's warm-up. Everything else in a record repeats exactly.
+running at once. Other programs kept about a third of its threads busy, and a busier machine can double a time.
+The times include the JIT's warm-up. Everything else in a record repeats exactly.
 
 ## Choices That Affect the Results
 

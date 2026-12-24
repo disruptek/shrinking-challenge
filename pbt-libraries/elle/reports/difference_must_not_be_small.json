@@ -1,11 +1,37 @@
 [
   {
-    "cases": 356,
+    "cases": 62,
     "evaluations": 156,
-    "milliseconds": 28.84379000000001,
+    "milliseconds": 62.47916,
     "minimal": true,
     "original": {
-      "p": "[14 11]"
+      "p": "[1913159422 1913159420]"
+    },
+    "seed": 1,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 3,
+    "evaluations": 144,
+    "milliseconds": 54.437178,
+    "minimal": true,
+    "original": {
+      "p": "[13 14]"
+    },
+    "seed": 2,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 104,
+    "evaluations": 125,
+    "milliseconds": 37.60875800000002,
+    "minimal": true,
+    "original": {
+      "p": "[189557 189558]"
     },
     "seed": 4,
     "shrunk": {
@@ -13,12 +39,25 @@
     }
   },
   {
-    "cases": 141,
-    "evaluations": 147,
-    "milliseconds": 20.750230999999992,
+    "cases": 24,
+    "evaluations": 115,
+    "milliseconds": 30.704968,
     "minimal": true,
     "original": {
-      "p": "[16 13]"
+      "p": "[879 878]"
+    },
+    "seed": 5,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 30,
+    "evaluations": 153,
+    "milliseconds": 39.703083,
+    "minimal": true,
+    "original": {
+      "p": "[57 56]"
     },
     "seed": 6,
     "shrunk": {
@@ -26,25 +65,129 @@
     }
   },
   {
-    "cases": 154,
-    "evaluations": 168,
-    "milliseconds": 19.28465400000001,
+    "cases": 28,
+    "evaluations": 155,
+    "milliseconds": 33.79748400000005,
     "minimal": true,
     "original": {
-      "p": "[26 30]"
+      "p": "[1626336574 1626336575]"
     },
-    "seed": 8,
+    "seed": 7,
     "shrunk": {
       "p": "[10 6]"
     }
   },
   {
-    "cases": 1116,
-    "evaluations": 99,
-    "milliseconds": 9.648903999999959,
+    "cases": 182,
+    "evaluations": 120,
+    "milliseconds": 26.172493000000017,
     "minimal": true,
     "original": {
-      "p": "[12 8]"
+      "p": "[13832 13833]"
+    },
+    "seed": 9,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 235,
+    "evaluations": 138,
+    "milliseconds": 26.401122,
+    "minimal": true,
+    "original": {
+      "p": "[77851252 77851251]"
+    },
+    "seed": 12,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 60,
+    "evaluations": 147,
+    "milliseconds": 27.303422999999995,
+    "minimal": true,
+    "original": {
+      "p": "[99 101]"
+    },
+    "seed": 13,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 36,
+    "evaluations": 120,
+    "milliseconds": 23.232673000000037,
+    "minimal": true,
+    "original": {
+      "p": "[127 126]"
+    },
+    "seed": 14,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 29,
+    "evaluations": 121,
+    "milliseconds": 21.165868999999947,
+    "minimal": true,
+    "original": {
+      "p": "[6946 6945]"
+    },
+    "seed": 15,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 150,
+    "evaluations": 110,
+    "milliseconds": 20.901544999999967,
+    "minimal": true,
+    "original": {
+      "p": "[87 88]"
+    },
+    "seed": 17,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 16,
+    "evaluations": 145,
+    "milliseconds": 25.654692000000033,
+    "minimal": true,
+    "original": {
+      "p": "[42 44]"
+    },
+    "seed": 18,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 75,
+    "evaluations": 142,
+    "milliseconds": 23.117808000000075,
+    "minimal": true,
+    "original": {
+      "p": "[989826 989827]"
+    },
+    "seed": 19,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 20,
+    "evaluations": 146,
+    "milliseconds": 23.966889999999964,
+    "minimal": true,
+    "original": {
+      "p": "[8388607 8388606]"
     },
     "seed": 20,
     "shrunk": {
@@ -52,12 +195,12 @@
     }
   },
   {
-    "cases": 22,
-    "evaluations": 112,
-    "milliseconds": 12.276108000000008,
+    "cases": 6,
+    "evaluations": 145,
+    "milliseconds": 22.90968800000004,
     "minimal": true,
     "original": {
-      "p": "[24 20]"
+      "p": "[3462561 3462559]"
     },
     "seed": 21,
     "shrunk": {
@@ -65,12 +208,51 @@
     }
   },
   {
-    "cases": 581,
-    "evaluations": 156,
-    "milliseconds": 13.50431099999999,
+    "cases": 120,
+    "evaluations": 135,
+    "milliseconds": 21.75021499999996,
     "minimal": true,
     "original": {
-      "p": "[15 11]"
+      "p": "[27969490 27969492]"
+    },
+    "seed": 23,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 121,
+    "evaluations": 201,
+    "milliseconds": 32.16361300000003,
+    "minimal": true,
+    "original": {
+      "p": "[24 27]"
+    },
+    "seed": 25,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 71,
+    "evaluations": 100,
+    "milliseconds": 16.921875999999948,
+    "minimal": true,
+    "original": {
+      "p": "[236 237]"
+    },
+    "seed": 26,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 90,
+    "evaluations": 115,
+    "milliseconds": 18.94473699999999,
+    "minimal": true,
+    "original": {
+      "p": "[1381 1382]"
     },
     "seed": 27,
     "shrunk": {
@@ -78,12 +260,51 @@
     }
   },
   {
-    "cases": 493,
-    "evaluations": 162,
-    "milliseconds": 20.823537999999974,
+    "cases": 84,
+    "evaluations": 129,
+    "milliseconds": 20.961746999999974,
     "minimal": true,
     "original": {
-      "p": "[12 11]"
+      "p": "[354004 354002]"
+    },
+    "seed": 28,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 56,
+    "evaluations": 141,
+    "milliseconds": 23.288869000000044,
+    "minimal": true,
+    "original": {
+      "p": "[20 22]"
+    },
+    "seed": 29,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 100,
+    "evaluations": 138,
+    "milliseconds": 23.11180700000004,
+    "minimal": true,
+    "original": {
+      "p": "[11 12]"
+    },
+    "seed": 30,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 151,
+    "evaluations": 121,
+    "milliseconds": 19.866684999999997,
+    "minimal": true,
+    "original": {
+      "p": "[7045 7043]"
     },
     "seed": 32,
     "shrunk": {
@@ -91,12 +312,38 @@
     }
   },
   {
-    "cases": 209,
-    "evaluations": 109,
-    "milliseconds": 14.367689000000016,
+    "cases": 6,
+    "evaluations": 120,
+    "milliseconds": 19.051786999999987,
     "minimal": true,
     "original": {
-      "p": "[546 542]"
+      "p": "[511 510]"
+    },
+    "seed": 33,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 14,
+    "evaluations": 121,
+    "milliseconds": 19.564809000000018,
+    "minimal": true,
+    "original": {
+      "p": "[12439 12437]"
+    },
+    "seed": 34,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 33,
+    "evaluations": 130,
+    "milliseconds": 20.138344000000032,
+    "minimal": true,
+    "original": {
+      "p": "[6521 6522]"
     },
     "seed": 35,
     "shrunk": {
@@ -104,12 +351,25 @@
     }
   },
   {
-    "cases": 132,
-    "evaluations": 220,
-    "milliseconds": 26.263864000000027,
+    "cases": 42,
+    "evaluations": 101,
+    "milliseconds": 16.65474499999986,
     "minimal": true,
     "original": {
-      "p": "[27 28]"
+      "p": "[11 7]"
+    },
+    "seed": 36,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 77,
+    "evaluations": 129,
+    "milliseconds": 20.574321000000005,
+    "minimal": true,
+    "original": {
+      "p": "[629399 629401]"
     },
     "seed": 37,
     "shrunk": {
@@ -117,12 +377,25 @@
     }
   },
   {
-    "cases": 306,
-    "evaluations": 149,
-    "milliseconds": 19.20358199999994,
+    "cases": 85,
+    "evaluations": 130,
+    "milliseconds": 20.713532000000036,
     "minimal": true,
     "original": {
-      "p": "[16 13]"
+      "p": "[1717427 1717429]"
+    },
+    "seed": 38,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 215,
+    "evaluations": 112,
+    "milliseconds": 18.213196000000043,
+    "minimal": true,
+    "original": {
+      "p": "[509 508]"
     },
     "seed": 41,
     "shrunk": {
@@ -130,12 +403,25 @@
     }
   },
   {
-    "cases": 161,
-    "evaluations": 156,
-    "milliseconds": 21.183131999999993,
+    "cases": 12,
+    "evaluations": 153,
+    "milliseconds": 24.183494999999944,
     "minimal": true,
     "original": {
-      "p": "[62 59]"
+      "p": "[50 49]"
+    },
+    "seed": 42,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 96,
+    "evaluations": 148,
+    "milliseconds": 23.132836000000047,
+    "minimal": true,
+    "original": {
+      "p": "[36192967 36192969]"
     },
     "seed": 43,
     "shrunk": {
@@ -143,12 +429,12 @@
     }
   },
   {
-    "cases": 13,
-    "evaluations": 110,
-    "milliseconds": 14.716402000000016,
+    "cases": 14,
+    "evaluations": 150,
+    "milliseconds": 23.02384199999996,
     "minimal": true,
     "original": {
-      "p": "[10 6]"
+      "p": "[134165200 134165202]"
     },
     "seed": 44,
     "shrunk": {
@@ -156,12 +442,38 @@
     }
   },
   {
-    "cases": 348,
-    "evaluations": 158,
-    "milliseconds": 19.822832000000012,
+    "cases": 20,
+    "evaluations": 130,
+    "milliseconds": 20.323391000000022,
     "minimal": true,
     "original": {
-      "p": "[14 16]"
+      "p": "[1510611 1510609]"
+    },
+    "seed": 45,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 162,
+    "evaluations": 103,
+    "milliseconds": 17.05506500000009,
+    "minimal": true,
+    "original": {
+      "p": "[394 396]"
+    },
+    "seed": 47,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 95,
+    "evaluations": 204,
+    "milliseconds": 31.83661900000012,
+    "minimal": true,
+    "original": {
+      "p": "[132 129]"
     },
     "seed": 48,
     "shrunk": {
@@ -169,12 +481,493 @@
     }
   },
   {
-    "cases": 5262,
-    "evaluations": 107,
-    "milliseconds": 8.566085000000001,
+    "cases": 94,
+    "evaluations": 125,
+    "milliseconds": 19.537868000000014,
     "minimal": true,
     "original": {
-      "p": "[11 10]"
+      "p": "[132526 132528]"
+    },
+    "seed": 49,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 9,
+    "evaluations": 133,
+    "milliseconds": 20.292412999999954,
+    "minimal": true,
+    "original": {
+      "p": "[9970592 9970593]"
+    },
+    "seed": 50,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 38,
+    "evaluations": 132,
+    "milliseconds": 20.678266,
+    "minimal": true,
+    "original": {
+      "p": "[7352795 7352796]"
+    },
+    "seed": 51,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 47,
+    "evaluations": 125,
+    "milliseconds": 19.661189999999884,
+    "minimal": true,
+    "original": {
+      "p": "[1469 1468]"
+    },
+    "seed": 52,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 13,
+    "evaluations": 111,
+    "milliseconds": 11.058997000000126,
+    "minimal": true,
+    "original": {
+      "p": "[246 248]"
+    },
+    "seed": 53,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 7,
+    "evaluations": 144,
+    "milliseconds": 12.712846999999972,
+    "minimal": true,
+    "original": {
+      "p": "[4180509 4180511]"
+    },
+    "seed": 54,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 90,
+    "evaluations": 132,
+    "milliseconds": 15.481126000000067,
+    "minimal": true,
+    "original": {
+      "p": "[4803935 4803936]"
+    },
+    "seed": 55,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 43,
+    "evaluations": 140,
+    "milliseconds": 20.499309999999937,
+    "minimal": true,
+    "original": {
+      "p": "[321193044 321193043]"
+    },
+    "seed": 56,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 151,
+    "evaluations": 131,
+    "milliseconds": 12.310192000000164,
+    "minimal": true,
+    "original": {
+      "p": "[1582683 1582682]"
+    },
+    "seed": 58,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 26,
+    "evaluations": 132,
+    "milliseconds": 12.134101999999869,
+    "minimal": true,
+    "original": {
+      "p": "[3892783 3892781]"
+    },
+    "seed": 59,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 228,
+    "evaluations": 120,
+    "milliseconds": 11.830733000000038,
+    "minimal": true,
+    "original": {
+      "p": "[6728 6726]"
+    },
+    "seed": 62,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 7,
+    "evaluations": 156,
+    "milliseconds": 15.69656900000016,
+    "minimal": true,
+    "original": {
+      "p": "[2147483647 2147483646]"
+    },
+    "seed": 63,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 46,
+    "evaluations": 120,
+    "milliseconds": 11.703895999999991,
+    "minimal": true,
+    "original": {
+      "p": "[15528 15530]"
+    },
+    "seed": 64,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 52,
+    "evaluations": 115,
+    "milliseconds": 11.245425999999892,
+    "minimal": true,
+    "original": {
+      "p": "[1999 1998]"
+    },
+    "seed": 65,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 60,
+    "evaluations": 156,
+    "milliseconds": 15.441079999999996,
+    "minimal": true,
+    "original": {
+      "p": "[1815547698 1815547696]"
+    },
+    "seed": 66,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 74,
+    "evaluations": 140,
+    "milliseconds": 14.261438999999987,
+    "minimal": true,
+    "original": {
+      "p": "[531818596 531818595]"
+    },
+    "seed": 67,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 87,
+    "evaluations": 110,
+    "milliseconds": 11.446733999999958,
+    "minimal": true,
+    "original": {
+      "p": "[124 125]"
+    },
+    "seed": 68,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 11,
+    "evaluations": 140,
+    "milliseconds": 16.664373000000012,
+    "minimal": true,
+    "original": {
+      "p": "[10 9]"
+    },
+    "seed": 69,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 27,
+    "evaluations": 143,
+    "milliseconds": 19.294001000000005,
+    "minimal": true,
+    "original": {
+      "p": "[54 55]"
+    },
+    "seed": 70,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 183,
+    "evaluations": 125,
+    "milliseconds": 12.682669999999785,
+    "minimal": true,
+    "original": {
+      "p": "[102785 102783]"
+    },
+    "seed": 72,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 42,
+    "evaluations": 140,
+    "milliseconds": 13.519367999999865,
+    "minimal": true,
+    "original": {
+      "p": "[351148312 351148311]"
+    },
+    "seed": 73,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 63,
+    "evaluations": 101,
+    "milliseconds": 10.420751000000061,
+    "minimal": true,
+    "original": {
+      "p": "[11 8]"
+    },
+    "seed": 74,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 62,
+    "evaluations": 116,
+    "milliseconds": 11.620900000000045,
+    "minimal": true,
+    "original": {
+      "p": "[1625 1623]"
+    },
+    "seed": 75,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 17,
+    "evaluations": 128,
+    "milliseconds": 11.907907999999967,
+    "minimal": true,
+    "original": {
+      "p": "[2664 2665]"
+    },
+    "seed": 76,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 187,
+    "evaluations": 122,
+    "milliseconds": 11.860520000000152,
+    "minimal": true,
+    "original": {
+      "p": "[13678 13677]"
+    },
+    "seed": 78,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 89,
+    "evaluations": 145,
+    "milliseconds": 13.476267999999791,
+    "minimal": true,
+    "original": {
+      "p": "[9019664 9019665]"
+    },
+    "seed": 79,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 233,
+    "evaluations": 151,
+    "milliseconds": 13.616501000000003,
+    "minimal": true,
+    "original": {
+      "p": "[119762781 119762780]"
+    },
+    "seed": 82,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 4,
+    "evaluations": 112,
+    "milliseconds": 10.490842999999916,
+    "minimal": true,
+    "original": {
+      "p": "[116 115]"
+    },
+    "seed": 83,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 228,
+    "evaluations": 143,
+    "milliseconds": 14.169255999999741,
+    "minimal": true,
+    "original": {
+      "p": "[15 12]"
+    },
+    "seed": 86,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 184,
+    "evaluations": 118,
+    "milliseconds": 11.666475999999815,
+    "minimal": true,
+    "original": {
+      "p": "[3254 3255]"
+    },
+    "seed": 88,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 156,
+    "evaluations": 193,
+    "milliseconds": 18.621320999999913,
+    "minimal": true,
+    "original": {
+      "p": "[29 28]"
+    },
+    "seed": 90,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 175,
+    "evaluations": 118,
+    "milliseconds": 11.50235799999999,
+    "minimal": true,
+    "original": {
+      "p": "[2555 2554]"
+    },
+    "seed": 92,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 66,
+    "evaluations": 115,
+    "milliseconds": 11.323803999999882,
+    "minimal": true,
+    "original": {
+      "p": "[1523 1525]"
+    },
+    "seed": 93,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 72,
+    "evaluations": 155,
+    "milliseconds": 14.385882000000016,
+    "minimal": true,
+    "original": {
+      "p": "[1879723751 1879723752]"
+    },
+    "seed": 94,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 377,
+    "evaluations": 146,
+    "milliseconds": 14.164717999999965,
+    "minimal": true,
+    "original": {
+      "p": "[96 94]"
+    },
+    "seed": 98,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 33,
+    "evaluations": 127,
+    "milliseconds": 11.821776000000117,
+    "minimal": true,
+    "original": {
+      "p": "[210166 210164]"
+    },
+    "seed": 99,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 59,
+    "evaluations": 143,
+    "milliseconds": 19.834474000000046,
+    "minimal": true,
+    "original": {
+      "p": "[21 22]"
+    },
+    "seed": 100,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 91,
+    "evaluations": 121,
+    "milliseconds": 11.668379000000062,
+    "minimal": true,
+    "original": {
+      "p": "[15504 15502]"
     },
     "seed": 101,
     "shrunk": {
@@ -182,12 +975,116 @@
     }
   },
   {
-    "cases": 1361,
-    "evaluations": 161,
-    "milliseconds": 12.800581000000033,
+    "cases": 14,
+    "evaluations": 139,
+    "milliseconds": 12.9285509999999,
     "minimal": true,
     "original": {
-      "p": "[15 12]"
+      "p": "[482113112 482113113]"
+    },
+    "seed": 102,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 329,
+    "evaluations": 145,
+    "milliseconds": 14.176459999999835,
+    "minimal": true,
+    "original": {
+      "p": "[15 17]"
+    },
+    "seed": 106,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 21,
+    "evaluations": 144,
+    "milliseconds": 13.907737000000253,
+    "minimal": true,
+    "original": {
+      "p": "[33 34]"
+    },
+    "seed": 107,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 18,
+    "evaluations": 110,
+    "milliseconds": 10.619924000000225,
+    "minimal": true,
+    "original": {
+      "p": "[13 14]"
+    },
+    "seed": 108,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 13,
+    "evaluations": 155,
+    "milliseconds": 16.840211999999966,
+    "minimal": true,
+    "original": {
+      "p": "[104 106]"
+    },
+    "seed": 109,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 69,
+    "evaluations": 121,
+    "milliseconds": 12.97295399999987,
+    "minimal": true,
+    "original": {
+      "p": "[12414 12413]"
+    },
+    "seed": 110,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 182,
+    "evaluations": 119,
+    "milliseconds": 12.307327000000257,
+    "minimal": true,
+    "original": {
+      "p": "[11850 11852]"
+    },
+    "seed": 112,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 73,
+    "evaluations": 155,
+    "milliseconds": 15.17839799999976,
+    "minimal": true,
+    "original": {
+      "p": "[63 61]"
+    },
+    "seed": 113,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 118,
+    "evaluations": 150,
+    "milliseconds": 17.920828000000277,
+    "minimal": true,
+    "original": {
+      "p": "[39146619 39146618]"
     },
     "seed": 115,
     "shrunk": {
@@ -195,25 +1092,155 @@
     }
   },
   {
-    "cases": 1273,
-    "evaluations": 102,
-    "milliseconds": 8.35663199999992,
+    "cases": 46,
+    "evaluations": 130,
+    "milliseconds": 11.625337999999985,
     "minimal": true,
     "original": {
-      "p": "[11 7]"
+      "p": "[5201 5202]"
     },
-    "seed": 128,
+    "seed": 116,
     "shrunk": {
       "p": "[10 6]"
     }
   },
   {
-    "cases": 324,
-    "evaluations": 230,
-    "milliseconds": 17.83932499999996,
+    "cases": 41,
+    "evaluations": 120,
+    "milliseconds": 10.955202999999969,
     "minimal": true,
     "original": {
-      "p": "[115 118]"
+      "p": "[23343 23344]"
+    },
+    "seed": 117,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 103,
+    "evaluations": 126,
+    "milliseconds": 12.096241000000063,
+    "minimal": true,
+    "original": {
+      "p": "[1282 1284]"
+    },
+    "seed": 119,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 107,
+    "evaluations": 204,
+    "milliseconds": 19.3090090000001,
+    "minimal": true,
+    "original": {
+      "p": "[109 113]"
+    },
+    "seed": 121,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 27,
+    "evaluations": 139,
+    "milliseconds": 12.926327000000182,
+    "minimal": true,
+    "original": {
+      "p": "[211969 211971]"
+    },
+    "seed": 122,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 40,
+    "evaluations": 138,
+    "milliseconds": 12.988863999999989,
+    "minimal": true,
+    "original": {
+      "p": "[75666409 75666407]"
+    },
+    "seed": 123,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 75,
+    "evaluations": 110,
+    "milliseconds": 11.296592999999966,
+    "minimal": true,
+    "original": {
+      "p": "[150 149]"
+    },
+    "seed": 124,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 108,
+    "evaluations": 119,
+    "milliseconds": 11.144448000000029,
+    "minimal": true,
+    "original": {
+      "p": "[86 87]"
+    },
+    "seed": 126,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 19,
+    "evaluations": 112,
+    "milliseconds": 10.655751999999907,
+    "minimal": true,
+    "original": {
+      "p": "[389 387]"
+    },
+    "seed": 127,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 276,
+    "evaluations": 122,
+    "milliseconds": 12.514374999999855,
+    "minimal": true,
+    "original": {
+      "p": "[29726 29724]"
+    },
+    "seed": 130,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 54,
+    "evaluations": 115,
+    "milliseconds": 12.766787999999973,
+    "minimal": true,
+    "original": {
+      "p": "[655 654]"
+    },
+    "seed": 131,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 28,
+    "evaluations": 116,
+    "milliseconds": 10.773622999999954,
+    "minimal": true,
+    "original": {
+      "p": "[1917 1916]"
     },
     "seed": 132,
     "shrunk": {
@@ -221,27 +1248,40 @@
     }
   },
   {
-    "cases": 673,
-    "evaluations": 170,
-    "milliseconds": 13.418669999999855,
+    "cases": 11,
+    "evaluations": 156,
+    "milliseconds": 14.04385099999983,
     "minimal": true,
     "original": {
-      "p": "[30 29]"
+      "p": "[1379748544 1379748542]"
     },
-    "seed": 139,
+    "seed": 133,
     "shrunk": {
       "p": "[10 6]"
     }
   },
   {
-    "cases": 30,
-    "evaluations": 105,
-    "milliseconds": 8.590410000000048,
+    "cases": 50,
+    "evaluations": 113,
+    "milliseconds": 10.559039999999964,
     "minimal": true,
     "original": {
-      "p": "[44 43]"
+      "p": "[1440 1441]"
     },
-    "seed": 140,
+    "seed": 134,
+    "shrunk": {
+      "p": "[10 6]"
+    }
+  },
+  {
+    "cases": 93,
+    "evaluations": 155,
+    "milliseconds": 13.993597000000246,
+    "minimal": true,
+    "original": {
+      "p": "[63 61]"
+    },
+    "seed": 135,
     "shrunk": {
       "p": "[10 6]"
     }
@@ -249,1052 +1289,12 @@
   {
     "cases": 18,
     "evaluations": 155,
-    "milliseconds": 17.460806000000105,
+    "milliseconds": 13.75942799999974,
     "minimal": true,
     "original": {
-      "p": "[33 30]"
+      "p": "[1237242028 1237242029]"
     },
-    "seed": 141,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 115,
-    "evaluations": 148,
-    "milliseconds": 16.703155999999943,
-    "minimal": true,
-    "original": {
-      "p": "[10 14]"
-    },
-    "seed": 143,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 315,
-    "evaluations": 169,
-    "milliseconds": 18.415955999999902,
-    "minimal": true,
-    "original": {
-      "p": "[52 54]"
-    },
-    "seed": 147,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 3290,
-    "evaluations": 157,
-    "milliseconds": 14.336990999999966,
-    "minimal": true,
-    "original": {
-      "p": "[15 19]"
-    },
-    "seed": 180,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 715,
-    "evaluations": 126,
-    "milliseconds": 10.018255999999948,
-    "minimal": true,
-    "original": {
-      "p": "[850 851]"
-    },
-    "seed": 188,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 605,
-    "evaluations": 155,
-    "milliseconds": 12.189055000000337,
-    "minimal": true,
-    "original": {
-      "p": "[16 13]"
-    },
-    "seed": 194,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 353,
-    "evaluations": 140,
-    "milliseconds": 11.41007500000013,
-    "minimal": true,
-    "original": {
-      "p": "[16 20]"
-    },
-    "seed": 198,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 220,
-    "evaluations": 101,
-    "milliseconds": 8.077949999999667,
-    "minimal": true,
-    "original": {
-      "p": "[11 7]"
-    },
-    "seed": 201,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 1440,
-    "evaluations": 160,
-    "milliseconds": 12.543870000000013,
-    "minimal": true,
-    "original": {
-      "p": "[42 46]"
-    },
-    "seed": 216,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 984,
-    "evaluations": 161,
-    "milliseconds": 12.54078500000011,
-    "minimal": true,
-    "original": {
-      "p": "[14 15]"
-    },
-    "seed": 226,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 1077,
-    "evaluations": 154,
-    "milliseconds": 12.12913300000018,
-    "minimal": true,
-    "original": {
-      "p": "[15 12]"
-    },
-    "seed": 237,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 283,
-    "evaluations": 155,
-    "milliseconds": 12.193423000000259,
-    "minimal": true,
-    "original": {
-      "p": "[13 15]"
-    },
-    "seed": 240,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 377,
-    "evaluations": 154,
-    "milliseconds": 12.435266000000222,
-    "minimal": true,
-    "original": {
-      "p": "[14 15]"
-    },
-    "seed": 244,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 1306,
-    "evaluations": 154,
-    "milliseconds": 12.120197000000221,
-    "minimal": true,
-    "original": {
-      "p": "[14 13]"
-    },
-    "seed": 257,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 29,
-    "evaluations": 151,
-    "milliseconds": 11.858896000000119,
-    "minimal": true,
-    "original": {
-      "p": "[17 19]"
-    },
-    "seed": 258,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 836,
-    "evaluations": 161,
-    "milliseconds": 20.427466000000116,
-    "minimal": true,
-    "original": {
-      "p": "[11 13]"
-    },
-    "seed": 267,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 478,
-    "evaluations": 169,
-    "milliseconds": 13.031424000000236,
-    "minimal": true,
-    "original": {
-      "p": "[31 29]"
-    },
-    "seed": 272,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 455,
-    "evaluations": 161,
-    "milliseconds": 12.399959999999766,
-    "minimal": true,
-    "original": {
-      "p": "[13 15]"
-    },
-    "seed": 277,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 1647,
-    "evaluations": 148,
-    "milliseconds": 11.693106000000064,
-    "minimal": true,
-    "original": {
-      "p": "[15 18]"
-    },
-    "seed": 294,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 608,
-    "evaluations": 150,
-    "milliseconds": 11.716750000000165,
-    "minimal": true,
-    "original": {
-      "p": "[12 15]"
-    },
-    "seed": 301,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 404,
-    "evaluations": 156,
-    "milliseconds": 12.133229999999884,
-    "minimal": true,
-    "original": {
-      "p": "[15 13]"
-    },
-    "seed": 305,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 2357,
-    "evaluations": 208,
-    "milliseconds": 16.453057000000104,
-    "minimal": true,
-    "original": {
-      "p": "[19 22]"
-    },
-    "seed": 329,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 1044,
-    "evaluations": 222,
-    "milliseconds": 17.00459100000007,
-    "minimal": true,
-    "original": {
-      "p": "[181 182]"
-    },
-    "seed": 340,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 585,
-    "evaluations": 196,
-    "milliseconds": 15.664628999999763,
-    "minimal": true,
-    "original": {
-      "p": "[18 17]"
-    },
-    "seed": 346,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 495,
-    "evaluations": 162,
-    "milliseconds": 13.043075000000126,
-    "minimal": true,
-    "original": {
-      "p": "[17 14]"
-    },
-    "seed": 351,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 218,
-    "evaluations": 105,
-    "milliseconds": 8.216819999999903,
-    "minimal": true,
-    "original": {
-      "p": "[10 8]"
-    },
-    "seed": 354,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 92,
-    "evaluations": 219,
-    "milliseconds": 16.73778999999964,
-    "minimal": true,
-    "original": {
-      "p": "[29 31]"
-    },
-    "seed": 355,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 2482,
-    "evaluations": 156,
-    "milliseconds": 12.124254000000612,
-    "minimal": true,
-    "original": {
-      "p": "[14 18]"
-    },
-    "seed": 380,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 316,
-    "evaluations": 162,
-    "milliseconds": 12.591078999999894,
-    "minimal": true,
-    "original": {
-      "p": "[17 15]"
-    },
-    "seed": 384,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 684,
-    "evaluations": 168,
-    "milliseconds": 12.91609799999982,
-    "minimal": true,
-    "original": {
-      "p": "[57 61]"
-    },
-    "seed": 391,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 701,
-    "evaluations": 168,
-    "milliseconds": 12.808545999999588,
-    "minimal": true,
-    "original": {
-      "p": "[43 47]"
-    },
-    "seed": 398,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 315,
-    "evaluations": 96,
-    "milliseconds": 7.714078000000235,
-    "minimal": true,
-    "original": {
-      "p": "[11 7]"
-    },
-    "seed": 402,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 553,
-    "evaluations": 108,
-    "milliseconds": 8.425361000000464,
-    "minimal": true,
-    "original": {
-      "p": "[14 15]"
-    },
-    "seed": 408,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 1623,
-    "evaluations": 107,
-    "milliseconds": 8.387229999999413,
-    "minimal": true,
-    "original": {
-      "p": "[11 8]"
-    },
-    "seed": 425,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 1109,
-    "evaluations": 212,
-    "milliseconds": 16.054609999999414,
-    "minimal": true,
-    "original": {
-      "p": "[24489 24487]"
-    },
-    "seed": 436,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 38,
-    "evaluations": 220,
-    "milliseconds": 16.381231999999635,
-    "minimal": true,
-    "original": {
-      "p": "[25 28]"
-    },
-    "seed": 437,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 31,
-    "evaluations": 154,
-    "milliseconds": 11.836794999999789,
-    "minimal": true,
-    "original": {
-      "p": "[14 13]"
-    },
-    "seed": 438,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 211,
-    "evaluations": 215,
-    "milliseconds": 16.221833000000352,
-    "minimal": true,
-    "original": {
-      "p": "[33 31]"
-    },
-    "seed": 441,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 670,
-    "evaluations": 223,
-    "milliseconds": 16.688607999999938,
-    "minimal": true,
-    "original": {
-      "p": "[50 46]"
-    },
-    "seed": 448,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 615,
-    "evaluations": 157,
-    "milliseconds": 12.137919999999802,
-    "minimal": true,
-    "original": {
-      "p": "[13 12]"
-    },
-    "seed": 455,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 1519,
-    "evaluations": 112,
-    "milliseconds": 8.72668600000015,
-    "minimal": true,
-    "original": {
-      "p": "[10 6]"
-    },
-    "seed": 471,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 1429,
-    "evaluations": 169,
-    "milliseconds": 12.941195000000683,
-    "minimal": true,
-    "original": {
-      "p": "[23 21]"
-    },
-    "seed": 486,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 972,
-    "evaluations": 223,
-    "milliseconds": 16.901226999999963,
-    "minimal": true,
-    "original": {
-      "p": "[255 254]"
-    },
-    "seed": 496,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 80,
-    "evaluations": 155,
-    "milliseconds": 11.86276399999997,
-    "minimal": true,
-    "original": {
-      "p": "[11 12]"
-    },
-    "seed": 497,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 429,
-    "evaluations": 107,
-    "milliseconds": 8.326084999999317,
-    "minimal": true,
-    "original": {
-      "p": "[11 9]"
-    },
-    "seed": 502,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 61,
-    "evaluations": 159,
-    "milliseconds": 12.17776400000048,
-    "minimal": true,
-    "original": {
-      "p": "[19 16]"
-    },
-    "seed": 503,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 1796,
-    "evaluations": 155,
-    "milliseconds": 12.035236000000005,
-    "minimal": true,
-    "original": {
-      "p": "[13 14]"
-    },
-    "seed": 521,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 267,
-    "evaluations": 270,
-    "milliseconds": 20.315967000000157,
-    "minimal": true,
-    "original": {
-      "p": "[31 33]"
-    },
-    "seed": 524,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 616,
-    "evaluations": 154,
-    "milliseconds": 11.928155999999746,
-    "minimal": true,
-    "original": {
-      "p": "[11 12]"
-    },
-    "seed": 531,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 1643,
-    "evaluations": 170,
-    "milliseconds": 12.826550000000658,
-    "minimal": true,
-    "original": {
-      "p": "[59 57]"
-    },
-    "seed": 548,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 42,
-    "evaluations": 154,
-    "milliseconds": 11.67121499999979,
-    "minimal": true,
-    "original": {
-      "p": "[12 15]"
-    },
-    "seed": 549,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 1886,
-    "evaluations": 162,
-    "milliseconds": 12.479249000000081,
-    "minimal": true,
-    "original": {
-      "p": "[15 14]"
-    },
-    "seed": 568,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 105,
-    "evaluations": 103,
-    "milliseconds": 8.037524999999768,
-    "minimal": true,
-    "original": {
-      "p": "[10 8]"
-    },
-    "seed": 570,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 1216,
-    "evaluations": 162,
-    "milliseconds": 13.972537000000784,
-    "minimal": true,
-    "original": {
-      "p": "[13 10]"
-    },
-    "seed": 583,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 166,
-    "evaluations": 193,
-    "milliseconds": 14.837339000000505,
-    "minimal": true,
-    "original": {
-      "p": "[15 18]"
-    },
-    "seed": 585,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 73,
-    "evaluations": 146,
-    "milliseconds": 11.385688999999921,
-    "minimal": true,
-    "original": {
-      "p": "[13 11]"
-    },
-    "seed": 586,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 799,
-    "evaluations": 57,
-    "milliseconds": 4.667217000000612,
-    "minimal": true,
-    "original": {
-      "p": "[10 6]"
-    },
-    "seed": 594,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 1862,
-    "evaluations": 205,
-    "milliseconds": 15.667845000000291,
-    "minimal": true,
-    "original": {
-      "p": "[28 25]"
-    },
-    "seed": 613,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 1512,
-    "evaluations": 155,
-    "milliseconds": 11.955997999999468,
-    "minimal": true,
-    "original": {
-      "p": "[14 13]"
-    },
-    "seed": 628,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 175,
-    "evaluations": 205,
-    "milliseconds": 15.4624400000003,
-    "minimal": true,
-    "original": {
-      "p": "[18 19]"
-    },
-    "seed": 630,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 2900,
-    "evaluations": 153,
-    "milliseconds": 11.909971999999769,
-    "minimal": true,
-    "original": {
-      "p": "[15 13]"
-    },
-    "seed": 659,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 53,
-    "evaluations": 140,
-    "milliseconds": 11.045792999999193,
-    "minimal": true,
-    "original": {
-      "p": "[14 10]"
-    },
-    "seed": 660,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 735,
-    "evaluations": 163,
-    "milliseconds": 12.250811000000361,
-    "minimal": true,
-    "original": {
-      "p": "[29 33]"
-    },
-    "seed": 668,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 1234,
-    "evaluations": 161,
-    "milliseconds": 12.181972000000485,
-    "minimal": true,
-    "original": {
-      "p": "[15 12]"
-    },
-    "seed": 681,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 1535,
-    "evaluations": 198,
-    "milliseconds": 14.754643999999928,
-    "minimal": true,
-    "original": {
-      "p": "[1727 1725]"
-    },
-    "seed": 697,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 716,
-    "evaluations": 162,
-    "milliseconds": 12.22210700000037,
-    "minimal": true,
-    "original": {
-      "p": "[10 14]"
-    },
-    "seed": 705,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 416,
-    "evaluations": 155,
-    "milliseconds": 11.836223999999618,
-    "minimal": true,
-    "original": {
-      "p": "[47 50]"
-    },
-    "seed": 710,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 78,
-    "evaluations": 158,
-    "milliseconds": 12.047039000000481,
-    "minimal": true,
-    "original": {
-      "p": "[15 18]"
-    },
-    "seed": 711,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 2134,
-    "evaluations": 102,
-    "milliseconds": 7.990136000000092,
-    "minimal": true,
-    "original": {
-      "p": "[10 7]"
-    },
-    "seed": 733,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 264,
-    "evaluations": 101,
-    "milliseconds": 8.0607180000003,
-    "minimal": true,
-    "original": {
-      "p": "[11 7]"
-    },
-    "seed": 736,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 261,
-    "evaluations": 99,
-    "milliseconds": 7.790380999999513,
-    "minimal": true,
-    "original": {
-      "p": "[12 8]"
-    },
-    "seed": 739,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 97,
-    "evaluations": 157,
-    "milliseconds": 11.91860800000022,
-    "minimal": true,
-    "original": {
-      "p": "[14 10]"
-    },
-    "seed": 740,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 255,
-    "evaluations": 220,
-    "milliseconds": 16.541712999999625,
-    "minimal": true,
-    "original": {
-      "p": "[26 28]"
-    },
-    "seed": 743,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 381,
-    "evaluations": 162,
-    "milliseconds": 12.232045000000191,
-    "minimal": true,
-    "original": {
-      "p": "[15 13]"
-    },
-    "seed": 747,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 1300,
-    "evaluations": 158,
-    "milliseconds": 11.981074999999564,
-    "minimal": true,
-    "original": {
-      "p": "[16 18]"
-    },
-    "seed": 760,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 770,
-    "evaluations": 105,
-    "milliseconds": 8.136559999999626,
-    "minimal": true,
-    "original": {
-      "p": "[10 6]"
-    },
-    "seed": 768,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 663,
-    "evaluations": 118,
-    "milliseconds": 8.943752000000416,
-    "minimal": true,
-    "original": {
-      "p": "[244 245]"
-    },
-    "seed": 775,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 757,
-    "evaluations": 157,
-    "milliseconds": 11.813200999999829,
-    "minimal": true,
-    "original": {
-      "p": "[10 12]"
-    },
-    "seed": 783,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 454,
-    "evaluations": 148,
-    "milliseconds": 11.724144000000436,
-    "minimal": true,
-    "original": {
-      "p": "[13 16]"
-    },
-    "seed": 788,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 828,
-    "evaluations": 221,
-    "milliseconds": 16.854809999999887,
-    "minimal": true,
-    "original": {
-      "p": "[30 31]"
-    },
-    "seed": 797,
-    "shrunk": {
-      "p": "[10 6]"
-    }
-  },
-  {
-    "cases": 314,
-    "evaluations": 223,
-    "milliseconds": 16.630388999999468,
-    "minimal": true,
-    "original": {
-      "p": "[241 242]"
-    },
-    "seed": 801,
+    "seed": 136,
     "shrunk": {
       "p": "[10 6]"
     }
