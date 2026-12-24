@@ -61,7 +61,7 @@
   (not (= n 500)))
 (defn rerun [seed]
   "The run of SEED, with the options README.md gives."
-  (check:run g rare :depth 0 :trials 100 :seed seed))
+  (check:run g rare :depth 0 :pairs 0 :trials 100 :seed seed))
 
 (let [rs (measure:records (toy g rare) 4 1000)
       seeds (range 1 (+ 1 (get (get rs 3) :seed)))
@@ -76,6 +76,19 @@
   (assert (= (fold + 0 (map (fn [r] (r :cases)) reruns))
              (fold + 0 (map (fn [r] (r :cases)) rs)))
           "the cases of a passing seed count toward the next failure"))
+
+; ── the start of a run ────────────────────────────────────────────────
+; G draws once, so it has no pair of edges. Here each seed would fail on a pair
+; first, and a test that asked only for a failure would pass.
+(let [wide (check:int 0 1000000)
+      two (check:tuple wide wide)
+      apart (fn [[a b]] (< (+ a b) 900000))]
+  (each r in (measure:records (toy two apart) 5 1000)
+    (let [again (check:run two apart :depth 0 :pairs 0 :trials 100
+                           :seed (r :seed))]
+      (assert (= :random (again :origin)))
+      (assert (= (string (again :original)) (r :original))
+              "a run starts from a random case, not from a pair of edges"))))
 
 ; ── the limit ─────────────────────────────────────────────────────────
 (let [c (toy (check:int 0 1000000) (fn [n] (< n 17)))
