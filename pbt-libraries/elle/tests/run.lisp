@@ -6,8 +6,9 @@
 (def script (path/join here "../run.lisp"))
 
 (defn command [& args]
-  "What `elle run.lisp ARGS` answers: its :exit, :stdout and :stderr."
-  (subprocess/system "elle" [script ...args]))
+  "What `elle run.lisp ARGS` answers: its :exit, :stdout and :stderr. The elle
+   is the one that runs this test."
+  (subprocess/system (elle/executable) [script ...args]))
 
 (with-temp-dir dir
   (let [r (command "--runs" "3" "--out" dir "reverse")]
